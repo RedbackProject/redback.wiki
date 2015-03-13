@@ -4,6 +4,29 @@ At the moment we only have one custom time stepper, ReturnMapIterDT, which reduc
 ## How to use it?
 This time stepper works with a postprocessor which monitors the maximum number of iteration of the returnMap algorithm over the whole mesh. It can then cut the time step by multiplying it by *ratio* (e.g. 0.5) if the maximum number of iteration is above *max_iter* or divide by that *ratio* if the maximum number of iteration is below *min_iter*.
 
+For example, create an AuxVariable...
+    [./returnmap_iter]
+      order = CONSTANT
+      family = MONOMIAL
+      block = 0
+    [../]
+
+... to use in an AuxKernel...
+    [./returnmap_iter]
+      type = MaterialRealAux
+      variable = returnmap_iter
+      property = returnmap_iter
+      block = 0
+    [../]
+
+... which will define a PostProcessor...
+    [./max_returnmap_iter]
+      type = ElementExtremeValue
+      variable = returnmap_iter
+    [../]
+
+... that is required by the TimeStepper:
+
     [./TimeStepper]
       type = ReturnMapIterDT
       dt = 1e-3
@@ -13,4 +36,4 @@ This time stepper works with a postprocessor which monitors the maximum number o
       dt_max = 1e-3
       postprocessor = max_returnmap_iter
       dt_min = 1e-5
-    [../]</verbatim>
+    [../]
