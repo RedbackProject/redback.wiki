@@ -40,3 +40,39 @@ For example, create an AuxVariable...
       postprocessor = max_returnmap_iter
       dt_min = 1e-5
     [../]
+
+# Using PostProcessors
+One good way to mix and match several time steppers is to use the PostprocessorDT TimeStepper.
+
+First, define some PostProcessors that you'll need:
+
+  [./num_nli]
+    type = NumNonlinearIterations
+  [../]
+  [./timestep]
+    type = TimestepSize
+  [../]
+
+Then, define a function with the formula you want, using other PostProcessors. For example, using the previous tilmestep and the number of non-linear iterations:
+
+  [./timestep_function]
+    type = ParsedFunction
+    value = 'max(1e-3, min(dt*max(1-0.1*(n-4), 0.2), 1.0))'
+    vals = 'num_nli timestep'
+    vars = 'n dt'
+  [../]
+
+This function can be turned into a PostProcessor of type PlotFunction:
+
+  [./new_timestep]
+    type = PlotFunction
+    function = timestep_function
+  [../]
+
+And that PostProcessor can then be used as a TimeStepper:
+
+  [./TimeStepper]
+    type = PostprocessorDT
+    dt = 0.5
+    postprocessor = new_timestep
+  [../]
