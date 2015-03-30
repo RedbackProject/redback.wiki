@@ -4,7 +4,7 @@ There are at least 3 ways of solving this problem:
 
 1. Add *porosity* as a variable and solve for it. This is the only proper way, but it might be costly so let's try to avoid it for now if possible... (Let see)
 
-1. Let MOOSE do its magic and see if it converges
+1. Let MOOSE do its magic and see if it converges. $a = 1$
 
 1. Let's give MOOSE a bit of help and solve for the mechanical porosity component in an explicit manner since it's quite small.
 
