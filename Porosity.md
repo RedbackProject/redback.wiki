@@ -3,7 +3,7 @@ Breaking down the code in several materials (for mechanics and the rest for exam
 There are at least 3 ways of solving this problem:
 1. Add *porosity* as a variable and solve for it. This is the only proper way, but it might be costly so let's try to avoid it for now if possible... (Let see)
 1. Let MOOSE do its magic and see if it converges
-2. Let's give MOOSE a bit of help and solve for the mechanical porosity component in an explicit manner since it's quite small.
+1. Let's give MOOSE a bit of help and solve for the mechanical porosity component in an explicit manner since it's quite small.
 
 We've chosen the last approach (for now). In practise this means that one needs to create some AuxVariables for the total and mechanical porosity. (The chemical one is computed as a material property.)
 
