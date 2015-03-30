@@ -19,7 +19,7 @@ We've chosen the last approach (for now). In practise this means that one needs 
       family = MONOMIAL
     [../]
 
-Those AuxVariables are then computed in AuxKernels. Note that the mechanical_porosity is only computed at the end of the tilmestep (explicit). The total_porosity needs to be told where to find the mechanical_porosity, but will find the chemical one directly as a material property.
+Those AuxVariables are then computed in AuxKernels. Note that in this example the mechanical_porosity is only computed at the end of the tilmestep (explicit). The user can opt for the fully implicit method, in which case the mechanical_porosity needs to be solved at residual. The total_porosity needs to be told where to find the mechanical_porosity, but will find the chemical one directly as a material property.
 
     [./total_porosity]
       type = RedbackTotalPorosityAux
