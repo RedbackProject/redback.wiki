@@ -1,5 +1,7 @@
 Breaking down the code in several materials (for mechanics and the rest for example) creates an issue with the treatment of porosity. The total porosity is the sum of the initial, mechanical and chemical components, where the chemical and mechanical components are computed in different materials, but those materials each use the total porosity, hence the dependency headache...
 
+\phi = \phi_0
+
 There are at least 3 ways of solving this problem:
 
 1. Add *porosity* as a variable and solve for it. This is the only proper way, but it might be costly so let's try to avoid it for now if possible... (Let see)
