@@ -5,10 +5,10 @@
 1. With MOOSE installed (and tested), you can now install Redback in a similar manner:
   1. Clone the project from GitHub
 
-    cd ~/projects
-    git clone https://github.com/pou036/redback.git
-    cd ~/projects/redback
-    git checkout master
+        cd ~/projects
+        git clone https://github.com/pou036/redback.git
+        cd ~/projects/redback
+        git checkout master
 
   1. Compile
 
