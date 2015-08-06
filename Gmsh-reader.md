@@ -25,7 +25,7 @@ You want your group "fracs" to be a lower-dimensional block so just write our ke
 
 ###Coding
 
-To complile only our file and not the entire libmesh, we modified the file [upadte_and_rebuild_libmesh.sh]().
+To complile only our file and not the entire libmesh, we modified the file [upadte_and_rebuild_libmesh.sh](https://github.com/idaholab/moose/blob/devel/scripts/update_and_rebuild_libmesh.sh).
 
 This file updates and rebuilds libmesh, but we delete the part about `git` to keep our local file. We delete also the `rm -rf` line (forced deleting) in order to rebuild only the files who changed in the directory ([gmsh_io.C](url_du_lien)).
 At last, we should know in which loops we need to enter, so we remove the appropriates `if`.
@@ -33,7 +33,7 @@ At last, we should know in which loops we need to enter, so we remove the approp
 ###Installation
 
 * copy [gmsh_io.C](url_du_lien) in `~/projects/moose/libmesh/src/mesh/`
-* copy [rebuild_libmesh.sh](https://github.com/idaholab/moose/blob/devel/scripts/update_and_rebuild_libmesh.sh) in `~/projects/moose/scripts`
+* copy [rebuild_libmesh.sh]() in `~/projects/moose/scripts`
 * export `MOOSE_JOBS=4`
 * from there (`~/projects/moose/scripts`) run `./rebuild_libmesh.sh`
 
