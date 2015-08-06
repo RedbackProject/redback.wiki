@@ -1,4 +1,6 @@
-As the .msh file does not differentiate lower-dimensional blocks and sidesets, we need to change the Gmsh format (and the Moose's reader). This will allow us for example to create 2D fractures in a 3D rock matrix.
+As the .msh file does not differentiate lower-dimensional blocks and sidesets, we need to change the Gmsh format (and the Moose's reader).
+
+This will allow us for example to create 2D fractures in a 3D rock matrix.
 
 ## Manual change of the .msh file
 Find in the file the paragraph that looks like this :
