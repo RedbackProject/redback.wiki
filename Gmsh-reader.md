@@ -21,7 +21,7 @@ You want your group "fracs" to be a lower-dimensional block so just write our ke
     3 2 "volume"
     $EndPhysicalNames
 
-##Install the new Gmsh reader in Moose
+##Moose's new Gmsh reader
 
 ###Coding
 
