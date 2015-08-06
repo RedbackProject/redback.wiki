@@ -13,7 +13,7 @@ Find in the file the paragraph that looks like this :
     3 2 "volume"
     $EndPhysicalNames`
 
-You want your group "fracs" to be a lower-dimensional block so just write our keyword *lower_dimensional_block* at the end of this line, like this :
+You want your group `"fracs"` to be a lower-dimensional block so just write our keyword *lower_dimensional_block* at the end of this line, like this :
 
     $PhysicalNames
     4
