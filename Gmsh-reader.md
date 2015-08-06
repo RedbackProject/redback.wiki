@@ -26,9 +26,9 @@ You want your group "fracs" to be a lower-dimensional block so just write our ke
 ###Coding
 
 To complile only our file and not the entire libmesh, we modified the file [upadte_and_rebuild_libmesh.sh]().
-This file updates and rebuilds libmesh, but we delete the part about git to keep our local file and rebuild only the files who changed in the directory (only ours).
-Also delete the "rm -rf" line (forced deleting) in order to rebuild only the files you touched.
-At last, we know in which loop we should be entering, so remove the appropriates "if".
+
+This file updates and rebuilds libmesh, but we delete the part about `git` to keep our local file. We delete also the `rm -rf` line (forced deleting) in order to rebuild only the files who changed in the directory ([gmsh_io.C](url_du_lien)).
+At last, we should know in which loops we need to enter, so we remove the appropriates `if`.
 
 ###Installation
 
