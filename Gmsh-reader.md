@@ -33,7 +33,7 @@ At last, we should know in which loops we need to enter, so we remove the approp
 ###Installation
 
 * copy [gmsh_io.C](url_du_lien) in `~/projects/moose/libmesh/src/mesh/`
-* copy [rebuild_libmesh.sh](url_du_lien) in `~/projects/moose/scripts`
+* copy [rebuild_libmesh.sh](https://github.com/idaholab/moose/blob/devel/scripts/update_and_rebuild_libmesh.sh) in `~/projects/moose/scripts`
 * export `MOOSE_JOBS=4`
 * from there (`~/projects/moose/scripts`) run `./rebuild_libmesh.sh`
 
