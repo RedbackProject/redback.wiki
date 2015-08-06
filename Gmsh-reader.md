@@ -23,6 +23,8 @@ You want your group `"fracs"` to be a lower-dimensional block so just write our 
     3 2 "volume"
     $EndPhysicalNames
 
+The group `"fracs"` will now be recognized as a block like the group `"volume"`.
+
 ##Moose's new Gmsh reader
 
 ###Coding
