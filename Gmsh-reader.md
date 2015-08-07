@@ -31,13 +31,13 @@ The group `"fracs"` will now be recognized as a block like the group `"volume"`.
 
 To compile only our file and not the entire libmesh, we modified the file [upadte_and_rebuild_libmesh.sh](https://github.com/idaholab/moose/blob/devel/scripts/update_and_rebuild_libmesh.sh).
 
-This file updates and rebuilds libmesh, but we delete the part about `git` to keep our local file. We delete also `rm -rf build` in the compilation section in order to rebuild only the files who changed in the directory ([gmsh_io.C](url_du_lien)).
+This file updates and rebuilds libmesh, but we delete the part about `git` to keep our local file. We delete also `rm -rf build` in the compilation section in order to rebuild only the files who changed in the directory ([gmsh_io.C](https://github.com/libMesh/libmesh/blob/master/src/mesh/gmsh_io.C)).
 At last, we should know in which loops we need to enter, so we remove the appropriates `if`.
 
 ###Installation
 
-* copy [gmsh_io.C](url_du_lien) in `~/projects/moose/libmesh/src/mesh/`
-* copy [rebuild_libmesh.sh]() in `~/projects/moose/scripts`
+* copy [gmsh_io.C](gmsh_io.C) in `~/projects/moose/libmesh/src/mesh/`
+* copy [rebuild_libmesh.sh](rebuild_libmesh.sh) in `~/projects/moose/scripts`
 * export `MOOSE_JOBS=4`
 * from there (`~/projects/moose/scripts`) run `./rebuild_libmesh.sh`
 
