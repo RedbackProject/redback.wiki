@@ -1,6 +1,6 @@
 Welcome to the redback wiki!
 
-The purpose of this wiki is to show some documentation eventually... :-)  on top of the [[LaTeX documentation|https://github.com/pou036/redback/blob/master/doc/theory/theory.tex]] in the source code.
+The purpose of this wiki is to show some documentation eventually... :-)  on top of the [[LaTeX documentation|https://github.com/pou036/redback/blob/master/doc/theory/theory.pdf]] in the source code.
 
 * [GettingStarted](Getting started)
 * [TimeStepper](TimeSteppers)
