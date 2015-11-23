@@ -22,10 +22,12 @@
 If you are getting failing tests on El Capitan, for Moose and for Redback MPI, it may be because your /etc/hosts HostName and your console HostName disagree.
 
 To check:
+     
      cat /etc/hosts
      scutil --get HostName
-
+     
 to change:
+     
      sudo scutil --set HostName 'newname'
-
+     
 setting this to localhost seems to resolve the problem, but may break other things -- proceed with caution!
