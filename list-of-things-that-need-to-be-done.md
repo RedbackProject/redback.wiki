@@ -25,9 +25,7 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
 - New features
  - setting T0 (and P0) for density reference temperature (and pore pressure) as fields from initial step rather than constants
  - Navier-Stokes incompressible
-- parameter optimization: investigate parameter optimization frameworks like RAVEN (a MOOSE-based code) or Dakota (from Sandia labs).
-
-http://www.diegomandelli.com/papers/2013/MC/MC2013RavenCode/ravenMC2013.pdf 
+- parameter optimization: investigate parameter optimization frameworks like RAVEN (a MOOSE-based code) or Dakota (from Sandia labs). See http://www.diegomandelli.com/papers/2013/MC/MC2013RavenCode/ravenMC2013.pdf for example.
 
 - Documentation
  - General document (English, conventions, etc)
@@ -42,7 +40,7 @@ http://www.diegomandelli.com/papers/2013/MC/MC2013RavenCode/ravenMC2013.pdf
  - Check OpenGeoSys for other benchmarks we could implement
 - Mech only (e.g. MCC, https://www.rocscience.com/help/phase2/webhelp9/pdf_files/verification/Phase2_StressVerification_Part1.pdf) 
 - HPC
- - based in UNSW, we have access to Leonardi, which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it
+ - based in UNSW, we have access to [http://leonardi.unsw.wikispaces.net](Leonardi), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it. 
  - Install MOOSE on Leonardi
 
 - Theory 
