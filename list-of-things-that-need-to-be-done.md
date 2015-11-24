@@ -28,10 +28,11 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
 - parameter optimization: investigate parameter optimization frameworks like RAVEN (a MOOSE-based code) or Dakota (from Sandia labs).
 
 http://www.diegomandelli.com/papers/2013/MC/MC2013RavenCode/ravenMC2013.pdf 
- - Documentation
-- General document (English, conventions, etc)
-- Doxygen
- - this is working, but there's nothing on it yet.  we would like our comments to conform.
+
+- Documentation
+ - General document (English, conventions, etc)
+ - Doxygen
+  - this is working, but there's nothing on it yet.  we would like our comments to conform.
 - Benchmarks
  - memory and cpu
 - Footing problem
