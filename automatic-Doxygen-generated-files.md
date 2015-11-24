@@ -1,6 +1,7 @@
 # Generating Doxygen documentation
 
-from the Redback directory:
+From the Redback directory:
     
     make doc
     
+The documentation should be generated in redneck\doc\doxygen
