@@ -40,7 +40,7 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - Check OpenGeoSys for other benchmarks we could implement
 - Mech only (e.g. MCC, https://www.rocscience.com/help/phase2/webhelp9/pdf_files/verification/Phase2_StressVerification_Part1.pdf) 
 - HPC
- - based in UNSW, we have access to [http://leonardi.unsw.wikispaces.net](Leonardi), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it. 
+ - based in UNSW, we have access to [Leonardi](http://leonardi.unsw.wikispaces.net), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it. 
  - Install MOOSE on Leonardi
 
 - Theory 
