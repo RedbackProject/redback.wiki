@@ -4,7 +4,7 @@ Dissipative feedBACKs in a tightly coupled manner.
 The purpose of this wiki is to show some documentation eventually... :-)  
 Currently we have 
 * the ongoing draft of Redback  [[LaTeX documentation|https://github.com/pou036/redback/blob/master/doc/theory/theory.pdf]] in the source code.
-* the automatic Doxygen-generated files
+* the [RedbackDoxygen](automatic Doxygen-generated files)
 
 Here are some other useful pages
 * [GettingStarted](Getting started)
