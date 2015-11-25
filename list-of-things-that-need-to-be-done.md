@@ -1,13 +1,16 @@
 Potential tasks/subjects
 
 - Meshing
+ - workflow to ingest CT scans
+
 - MOOSE functionalities
  - Learn how to place a mutli-app in a box (rather than single point)
+
 - Redback software architecture: 
  - memory blow out (using so many material properties).  Need to run profiler (Instruments?)
 Currently we are duplicating a lot of matrix variables in our calculation.  Need optimizing (but only after we get the right results, of course)
-- clever memory allocation based on AuxVars turned on
-- move towards using TensorMechanics in its new form (action, userobjects, etc.)
+ - clever memory allocation based on AuxVars turned on
+ - move towards using TensorMechanics in its new form (action, userobjects, etc.)
  - we would like to be able to use the Moose TensorMechanics module with API calls and also (eventually) be able to contribute our stuff upstream; current state is copy-paste based.
 
 - Bugs
