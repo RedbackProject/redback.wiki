@@ -25,6 +25,7 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - proper use of Atom.io and appropriate plugins
  - investigate the Moose de-linter; we would like to get our code conformant to Moose standards with minimal effort on our part
  - memory and cpu
+
 - New features
  - restart functionality ([issue](https://github.com/pou036/redback/issues/2))
  - setting T0 (and P0) for density reference temperature (and pore pressure) as fields from initial step rather than constants
