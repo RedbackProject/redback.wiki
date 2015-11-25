@@ -23,6 +23,7 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - investigate the Moose de-linter; we would like to get our code conformant to Moose standards with minimal effort on our part
  - memory and cpu
 - New features
+ - restart functionality [open issue](https://github.com/pou036/redback/issues/2)
  - setting T0 (and P0) for density reference temperature (and pore pressure) as fields from initial step rather than constants
  - Navier-Stokes incompressible
 - parameter optimization: investigate parameter optimization frameworks like RAVEN (a MOOSE-based code) or Dakota (from Sandia labs). See http://www.diegomandelli.com/papers/2013/MC/MC2013RavenCode/ravenMC2013.pdf for example.
