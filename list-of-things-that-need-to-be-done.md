@@ -3,24 +3,23 @@ Potential tasks/subjects
 - Meshing
 - MOOSE functionalities
  - Learn how to place a mutli-app in a box (rather than single point)
--Redback software architecture: 
+- Redback software architecture: 
  - memory blow out (using so many material properties).  Need to run profiler (Instruments?)
 Currently we are duplicating a lot of matrix variables in our calculation.  Need optimizing (but only after we get the right results, of course)
 - clever memory allocation based on AuxVars turned on
--move towards using TensorMechanics in its new form (action, userobjects, etc.)
+- move towards using TensorMechanics in its new form (action, userobjects, etc.)
  - we would like to be able to use the Moose TensorMechanics module with API calls and also (eventually) be able to contribute our stuff upstream; current state is copy-paste based.
 
 - Bugs
  - sure to be plenty
-- Action to ask for blocks
+ - Action to ask for blocks
 - Clean-up code
-- (trivial) Remove yield in RedbackMechElastic
-- (trivial) Remove “problems” folder
-- default values for RedbackMaterial so we can use ElasticMaterial on its own (for Eleni)
-- ElasticMaterial clean-up, don’t ask for yield and other useless stuff…
-
-- Static analyser; syntax checker
-- Atom.io
+ - (trivial) Remove yield in RedbackMechElastic
+ - (trivial) Remove “problems” folder
+ - default values for RedbackMaterial so we can use ElasticMaterial on its own (for Eleni)
+ - ElasticMaterial clean-up, don’t ask for yield and other useless stuff…
+ - Static analyser; syntax checker
+ - proper use of Atom.io and appropriate plugins
  - investigate the Moose de-linter; we would like to get our code conformant to Moose standards with minimal effort on our part
 - New features
  - setting T0 (and P0) for density reference temperature (and pore pressure) as fields from initial step rather than constants
