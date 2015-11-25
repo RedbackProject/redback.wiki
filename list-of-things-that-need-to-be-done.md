@@ -21,6 +21,7 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - Static analyser; syntax checker
  - proper use of Atom.io and appropriate plugins
  - investigate the Moose de-linter; we would like to get our code conformant to Moose standards with minimal effort on our part
+ - memory and cpu
 - New features
  - setting T0 (and P0) for density reference temperature (and pore pressure) as fields from initial step rather than constants
  - Navier-Stokes incompressible
@@ -31,18 +32,17 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - Doxygen
   - this is working, but there's nothing on it yet.  we would like our comments to conform.
 - Benchmarks
- - memory and cpu
-- Footing problem
+ - Footing problem
  - apply stress on part of a matrix block, fluid comes out; what's happening in detail?
-- Clean up tests (and document that some only exercise some redback objects, don’t have analytical or solution or anything to compare…)
+ - Clean up tests (and document that some only exercise some redback objects, don’t have analytical or solution or anything to compare…)
  - unit tests
  - Check OpenGeoSys for other benchmarks we could implement
-- Mech only (e.g. MCC, https://www.rocscience.com/help/phase2/webhelp9/pdf_files/verification/Phase2_StressVerification_Part1.pdf) 
-- HPC
- - based in UNSW, we have access to [Leonardi](http://leonardi.unsw.wikispaces.net), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it. 
- - Install MOOSE on Leonardi
+ - Mech only (e.g. MCC, https://www.rocscience.com/help/phase2/webhelp9/pdf_files/verification/Phase2_StressVerification_Part1.pdf) 
 
-- Theory 
+- HPC
+ - Install MOOSE on Leonardi. Based in UNSW, we have access to [Leonardi](http://leonardi.unsw.wikispaces.net), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it.
+
+- Theory (more like PhD topics...)
  - Navier-Stokes boundary conditions
  - Pore collapse
  - Matching sandstone
