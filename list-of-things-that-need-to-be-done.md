@@ -3,6 +3,10 @@ Potential tasks/subjects
 - Meshing
  - workflow to ingest CT scans
 
+- GUI
+ - fix peacock. (Currently, the postprocessors don't display, see https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fidaholab%2Fmoose%2Fissues%2F5993&sa=D&sntz=1&usg=AFQjCNE5oPwPFnEWEyEbYCjDVbqD3Pu72A
+ - custom tweaks to peacock
+
 - MOOSE functionalities
  - Learn how to place a mutli-app in a box (rather than single point)
 
