@@ -1,3 +1,7 @@
+**NOTE:** Since the 1st of December 2015 Redback is officially in MOOSE's [repos](https://moosebuild.org). This will cause a bit of rearrangement on the way Redback is being developed, maintained and updated. For any issues you encounter do not hesitate to contact us.
+
+============
+
 Welcome to the wiki of Redback, an application developed to model multi-physics Rock mEchanics with
 Dissipative feedBACKs in a tightly coupled manner.
 
