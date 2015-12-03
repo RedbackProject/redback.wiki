@@ -13,6 +13,7 @@ Here are some other useful pages
 * New [Gmsh reader](Gmsh reader) : reading lower-dimensional elements
 * (Partial) [RedbackBranches](List of Redback branches) to keep track of current developments
 * A [list of things that need to be done](list of things that need to be done).
+* [Setting up Atom](Setting up Atom)
 
 We also have submitted a couple of manuscripts for publication:
 * one to to _Computers and Geotechnics_ to describe specifically the mechanics
