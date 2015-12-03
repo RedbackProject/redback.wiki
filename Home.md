@@ -2,8 +2,6 @@
 
 ***
 
-============
-
 Welcome to the wiki of Redback, an application developed to model multi-physics Rock mEchanics with
 Dissipative feedBACKs in a tightly coupled manner.
 
