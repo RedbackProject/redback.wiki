@@ -44,8 +44,8 @@ Installation:
 Install from atom.
 
 Bugs: 
-1.	This will sometimes produce nonsense if you have more than one file open that has errors.  Workaround: close all files except one.
-2.	It will complain about binary operators in this statement: template<>.  Workaround: ignore it.
+1. This will sometimes produce nonsense if you have more than one file open that has errors.  Workaround: close all files except one.
+2. It will complain about binary operators in this statement: template<>.  Workaround: ignore it.
  
 ###Switch-header-source:
 
