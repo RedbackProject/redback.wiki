@@ -13,8 +13,7 @@ Install from within atom; Then from command prompt within Redback directory, run
     
     make clang_complete
     
-This generates a .clang_complete file in the Redback directory, that has references to objects in both Moose and Redback.  
-This functionality is part of Moose.
+This generates a .clang_complete file in the Redback directory, that has references to objects in both Moose and Redback.  This functionality is implemented in Moose's makefile.
 
 ###Autocomplete-moose:
 Similar, but for *.i moose input files.  Install from atom; no config needed.
