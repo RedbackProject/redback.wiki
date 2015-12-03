@@ -31,3 +31,12 @@ to change:
      sudo scutil --set HostName 'newname'
      
 setting this to localhost seems to resolve the problem, but may break other things -- proceed with caution!
+
+
+### Software
+
+We use Atom for coding.  Here's a guide on setting it up with some useful plugins.
+
+We use SourceTree for syncing with Github.
+
+Most development is done on OSX.
