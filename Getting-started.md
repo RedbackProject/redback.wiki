@@ -35,7 +35,7 @@ setting this to localhost seems to resolve the problem, but may break other thin
 
 ### Software
 
-We use Atom for coding.  Here's a guide on setting it up with some useful plugins (https://github.com/pou036/redback/wiki/Setting-up-Atom).
+We use Atom for coding.  [Here's a guide on setting it up with some useful plugins] (setting up atom).
 
 We use SourceTree for syncing with Github.
 
