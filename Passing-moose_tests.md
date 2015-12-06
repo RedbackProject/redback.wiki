@@ -60,7 +60,7 @@ Run moose_tests 3; for each of the files it complains about, open in Atom, go to
 
 ##Test 4: Whitespaces:
 
-After your code passed the first three tests, run this command in the console, from the Redback directory, to strip trailing whitespaces and tabs from your .py and .i files:
+After your code passes the first three tests, run this command in the console, from the Redback directory, to strip trailing whitespaces and tabs from your .py and .i files:
     
     find . -name '*.[Chi]' -or -name '*.py' | xargs perl -pli -e 's/\s+$//'
     
