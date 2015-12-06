@@ -56,7 +56,9 @@ Run moose_tests 2; manually remove each of the banned keywords while making sure
 We're asking the Moose team to exclude the Unit folder so we can use e.g. std::cerr.
 
 ##Test 3: Style Files
-Run moose_tests 3; for each of the files it complains about, open in Atom, go to Packages-> Clang-format -> Format.  This auto-formats your file to match *most* of the Moose guidelines.  Note this only works for .C and .h files.  Using clang-format on .i or .py files will produce nonsense.
+Run moose_tests 3; for each of the files it complains about, open in Atom, go to Packages-> Clang-format -> Format.  This auto-formats your file to match *most* of the Moose guidelines regarding spaces and newlines.  Note that it will not fix variable naming or other more complicated stuff.  
+
+Also, this only works for .C and .h files.  Using clang-format on .i or .py files will produce nonsense.
 
 ##Test 4: Whitespaces
 
