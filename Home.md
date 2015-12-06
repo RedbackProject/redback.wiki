@@ -23,5 +23,5 @@ We also have submitted a couple of manuscripts for publication:
 * one to to _Computers and Geotechnics_ to describe specifically the mechanics
 * one to _Rock Mechanics and Rock Engineering_ to describe the full multi physics approach
 
-We are working towards merging our code upstream
+We are working towards merging our code upstream:
 * Passing [the preliminary tests](Passing moose_tests)
