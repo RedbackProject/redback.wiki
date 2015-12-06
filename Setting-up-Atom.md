@@ -1,9 +1,10 @@
 # Setting up Atom for Redback
 
-Atom is a hackable text-editor from Github.  We’ll be using Atom, plus a few plugins, to work with Redback code.
+[Atom](https://atom.io/) is a hackable text-editor from Github.  We’ll be using Atom, plus a few plugins, to work with Redback code.
 
-##Version:
-Atom: 1.2.4 (or latest)
+##Versions:
+Atom: latest
+Linter: 1.2.4 (to preserve compatibility with linter-moose).
 
 ##Plugins:
 
