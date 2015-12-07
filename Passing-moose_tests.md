@@ -37,7 +37,7 @@ A local version of this test has been included in the Redback folder, under moos
 
 To use it, run:
     
-    moose_tests [test]
+    ./moose_tests.sh [test]
     
 Where [test] = 0 runs all tests, 1-4 runs the tests individually.
 
