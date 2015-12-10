@@ -46,7 +46,7 @@ Where [test] = 0 runs all tests, 1-4 runs the tests individually.
 
 Now automated!  Run the following from the Redback directory to format your code before a commit:
     
-    ./moose-format.sh
+    ./formatter.sh
     
 #Passing the tests, long version
 
