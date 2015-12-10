@@ -66,3 +66,9 @@ After your code passes the first three tests, run this command in the console, f
     
     find . -name '*.[Chi]' -or -name '*.py' | xargs perl -pli -e 's/\s+$//'
     
+Passing the tests automatically
+
+Now automated!  Run the following from the Redback directory to format your code before a commit:
+    
+    ./moose-format.sh
+    
