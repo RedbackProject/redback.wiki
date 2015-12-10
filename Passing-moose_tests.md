@@ -11,13 +11,6 @@ From the Moose dev team:
 >
 >On the backend it is just shell scripts so if there is anything special you need it is easily doable.
 
-Update: Passing the tests automatically
-
-Now automated!  Run the following from the Redback directory to format your code before a commit:
-    
-    ./moose-format.sh
-    
-
 The automated pre-test is as follows:
     
     function tab_files()
@@ -48,7 +41,14 @@ To use it, run:
     
 Where [test] = 0 runs all tests, 1-4 runs the tests individually.
 
-#Passing the tests
+
+#Update: Passing the tests automatically
+
+Now automated!  Run the following from the Redback directory to format your code before a commit:
+    
+    ./moose-format.sh
+    
+#Passing the tests, long version
 
 Basically, we are setting up our files to pass the tests on this page: 
 
