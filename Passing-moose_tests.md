@@ -11,6 +11,13 @@ From the Moose dev team:
 >
 >On the backend it is just shell scripts so if there is anything special you need it is easily doable.
 
+Update: Passing the tests automatically
+
+Now automated!  Run the following from the Redback directory to format your code before a commit:
+    
+    ./moose-format.sh
+    
+
 The automated pre-test is as follows:
     
     function tab_files()
@@ -65,10 +72,4 @@ Also, this only works for .C and .h files.  Using clang-format on .i or .py file
 After your code passes the first three tests, run this command in the console, from the Redback directory, to strip trailing whitespaces and tabs from your .py and .i files:
     
     find . -name '*.[Chi]' -or -name '*.py' | xargs perl -pli -e 's/\s+$//'
-    
-Passing the tests automatically
-
-Now automated!  Run the following from the Redback directory to format your code before a commit:
-    
-    ./moose-format.sh
     
