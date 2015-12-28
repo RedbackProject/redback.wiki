@@ -20,7 +20,7 @@ Here are some other useful pages
 * [Setting up Atom](Setting up Atom)
 
 We also have submitted a couple of manuscripts for publication:
-* one to to _Computers and Geotechnics_ to describe specifically the mechanics. The manuscript was accepted for publication on the 27th of December, 2015.
+* one to _Computers and Geotechnics_ to describe specifically the mechanics. The manuscript was accepted for publication on the 27th of December, 2015.
 * one to _Rock Mechanics and Rock Engineering_ to describe the full multi physics approach
 
 We are working towards merging our code upstream:
