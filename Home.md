@@ -5,7 +5,12 @@
 Welcome to the wiki of Redback, an application developed to model multi-physics Rock mEchanics with
 Dissipative feedBACKs in a tightly coupled manner.
 
-The purpose of this wiki is to show some documentation eventually... :-)  
+The technical details of the code together with some state-of-the-art applications are summarised in the following publications:
+* Poulet T. and E. Veveakis, 2016. A viscoplastic approach for pore collapse in saturated soft rocks using REDBACK: an open-source parallel simulator for Rock mEchanics with Dissipative feedBACKs, _Computers and Geotechnics_, accepted for publication on the 27th of December, 2015.
+* one to _Rock Mechanics and Rock Engineering_ to describe the full multi physics approach
+
+
+The purpose of this wiki is to show some user-friendly documentation eventually... :-)  
 Currently we have 
 * the ongoing draft of Redback  [[LaTeX documentation|https://github.com/pou036/redback/blob/master/doc/theory/theory.pdf]] in the source code.
 * the [RedbackDoxygen](automatic Doxygen-generated files)
@@ -18,10 +23,6 @@ Here are some other useful pages
 * (Partial) [RedbackBranches](List of Redback branches) to keep track of current developments
 * A [list of things that need to be done](list of things that need to be done).
 * [Setting up Atom](Setting up Atom)
-
-We also have submitted a couple of manuscripts for publication:
-* one to _Computers and Geotechnics_ to describe specifically the mechanics. The manuscript was accepted for publication on the 27th of December, 2015.
-* one to _Rock Mechanics and Rock Engineering_ to describe the full multi physics approach
 
 We are working towards merging our code upstream:
 * Passing [the preliminary tests](Passing moose_tests)
