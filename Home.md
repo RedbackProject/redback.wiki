@@ -24,4 +24,4 @@ We are working towards merging our code upstream:
 
 **Publications** 
 
-See the [List of Publications](List of Publications) that are using Redback
+See the list of [Publications](Publications) that are using Redback.
