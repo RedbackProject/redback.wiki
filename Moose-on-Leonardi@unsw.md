@@ -8,7 +8,15 @@ http://leonardi.unsw.wikispaces.net/Getting+Started
 
 To submit a job:
     
-    qsub
+    qsub <jobscript_filename>
+    
+To track status of jobs:
+    
+    qstat -u <username; usually zID>
+    
+To delete a job:
+    
+    qdel <job id; get this from qsub/qstat>
     
 # Compiling Moose
 
