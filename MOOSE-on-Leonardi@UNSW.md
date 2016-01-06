@@ -1,9 +1,9 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it.
 
-# Running a MOOSE job on Leonardi
+# How to use Leonardi
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
-More fancy scripting tips can be found:
+To run MOOSE/Redback jobs on Leonardi, more fancy scripting tips can be found:
 * regarding PBS: https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables
 * regarding mpirun: https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php
 
