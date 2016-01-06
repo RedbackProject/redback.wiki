@@ -1,12 +1,11 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it.
 
 # Running a job on Leonardi
-This will get you started:
-http://leonardi.unsw.wikispaces.net/Getting+Started
+This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
+More fancy scripting tips can be found on https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables
 
-
-To submit a job:
+Basically, to submit a job:
     
     qsub <jobscript_filename>
     
@@ -18,6 +17,7 @@ To delete a job:
     
     qdel <job id; get this from qsub/qstat>
     
+
 # Compiling Moose
 
 # Running Moose
@@ -27,4 +27,3 @@ To delete a job:
 ## Running your own compiled version
 
 # Running Redback
-
