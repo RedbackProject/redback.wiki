@@ -3,7 +3,9 @@ Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page do
 # Running a job on Leonardi
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
-More fancy scripting tips can be found on https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables
+More fancy scripting tips can be found:
+* regarding PBS: https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables
+* regarding mpirun: https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php
 
 Basically, to submit a job:
     
