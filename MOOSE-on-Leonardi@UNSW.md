@@ -50,6 +50,7 @@ For job optimization, the following may be useful (to be expanded on):
 # Compiling Moose
 
 Look under Redback/installation/Leonardi.
+The following instructions only work when starting from a clean slate. If you already have some components installed, you need to edit the `install.sh` script accordingly.
 * copy the following files in your home directory on Leonardi:
  *  `install.sh`
  *  `moose-dev-gcc`
