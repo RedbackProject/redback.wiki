@@ -51,11 +51,15 @@ For job optimization, the following may be useful (to be expanded on):
 
 Look under Redback/installation/Leonardi.
 * copy the following files in your home directory on Leonardi:
-*  =install.sh=
-*  =moose-dev-gcc=
-*  =.moose-profile=
-*  =test_redback.pbs= 
-install.sh goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
+ *  `install.sh`
+ *  `moose-dev-gcc`
+ *  `.moose-profile`
+ *  `test_redback.pbs`
+* make `install.sh` executable with `chmod u+x install.sh`
+* run `install.sh` with `./install.sh` This should take about 45min.
+* Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
+
+`install.sh` goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
 # Updating Moose
 
