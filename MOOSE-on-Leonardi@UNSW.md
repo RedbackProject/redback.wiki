@@ -49,9 +49,9 @@ For job optimization, the following may be useful (to be expanded on):
     
 # Compiling Moose
 
-Various scripts are viewable under Redback/installation/Leonardi.
+Look under Redback/installation/Leonardi.
 
-Specifically, install.sh goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
+install.sh goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
 # Updating Moose
 
@@ -69,3 +69,5 @@ qsub <jobfile_that_contains_your_simulation>
 ## Running your own compiled version
 
 # Running Redback
+
+Redback/doc/Leonardi/test_redback.pbs is an example job to run a simulation using Redback.
