@@ -23,11 +23,11 @@ To track status of jobs:
     
     squeue -u <username; usually zID>
 
-You will see several lines like this:
+You will see lines like this:
     
     26062   short64  CASE1-7 z3268988  R    5:08:11      1 ec06b01
     
-the 'R' means it's running.  'C means it's cancelled (or finished).
+the first number is the job number.  'R' means it's running.  'C' would means it's cancelled (or finished).
 
 To see when your job will be started:
     
