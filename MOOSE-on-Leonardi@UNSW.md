@@ -67,7 +67,7 @@ module load thomas/moose_module
 qsub <jobfile_that_contains_your_simulation>
 
 ## Running your own compiled version
+Once we have a clean version of install.sh, you will be able to run that in your own folder to generate a compiled Moose environment.
 
 # Running Redback
-
 Redback/doc/Leonardi/test_redback.pbs is an example job to run a simulation using Redback.
