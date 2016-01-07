@@ -49,7 +49,8 @@ Currently we are duplicating a lot of matrix variables in our calculation.  Need
  - Mech only (e.g. MCC, https://www.rocscience.com/help/phase2/webhelp9/pdf_files/verification/Phase2_StressVerification_Part1.pdf) 
 
 - HPC
- - Install MOOSE on Leonardi. Based in UNSW, we have access to [Leonardi](http://leonardi.unsw.wikispaces.net), which is an extremely powerful supercomputer.  We just need to figure out how to take advantage of it.
+ - we now have Moose on Leonardi!  There are sure to be bugs though.
+ - We also have Moose on Pawsie.
 
 - Theory (more like PhD topics...)
  - Navier-Stokes boundary conditions
