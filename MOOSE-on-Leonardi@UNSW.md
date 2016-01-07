@@ -41,7 +41,7 @@ For job optimization, the following may be useful (to be expanded on):
 
 Various scripts are viewable under Redback/installation/Leonardi.
 
-Specifically, install.sh goes through setting up the dependencies, then Moose and Redback.
+Specifically, install.sh goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
 # Updating Moose
 
