@@ -3,6 +3,8 @@ Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page do
 # How to use Leonardi
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
+We also have a tutorial introducing you to Linux and HPC in general: http://cfdlab.unsw.wikispaces.net/file/detail/hpc-tutorial-gsoe9400.pptx
+
 Connect to the cluster for example (using your proper zID) with
     
     ssh <username; e.g. z123456>@leonardi.eng.unsw.edu.au
@@ -14,6 +16,8 @@ To run MOOSE/Redback jobs on Leonardi, more fancy scripting tips can be found:
 Basically, to submit a job:
     
     qsub <jobscript_filename>
+
+Please note that you have to specify which queue your job belongs to in your jobscript or you'll get an error.
     
 To track status of jobs:
     
@@ -22,13 +26,35 @@ To track status of jobs:
 To delete a job:
     
     qdel <job id; get this from qsub/qstat>
-    
 
+To watch a job's output in real-time:
+    
+    tail -f <filename of output; usually slurm-(jobnumber).out>
+    
+For job optimization, the following may be useful (to be expanded on):
+    
+    Slurm srun
+    Sacct
+    Scontrol show job
+    
 # Compiling Moose
+
+Various scripts are viewable under Redback/installation/Leonardi.
+
+Specifically, install.sh goes through setting up the dependencies, then Moose and Redback.
+
+# Updating Moose
+
 
 # Running Moose
 
 ## Running the precompiled version
+the specific details are subject to change because it's not set up yet!
+
+Probably it will be like this:
+
+module load thomas/moose_module
+qsub <jobfile_that_contains_your_simulation>
 
 ## Running your own compiled version
 
