@@ -13,7 +13,7 @@ To run MOOSE/Redback jobs on Leonardi, more fancy scripting tips can be found:
 * [regarding PBS](https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables) (external link)
 * [regarding mpirun](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php) (external link)
 
-Basically, to submit a job:
+To submit a job:
     
     qsub <jobscript_filename>
 
@@ -21,7 +21,17 @@ Please note that you have to specify which queue your job belongs to in your job
     
 To track status of jobs:
     
-    qstat -u <username; usually zID>
+    squeue -u <username; usually zID>
+
+You will see several lines like this:
+    
+    26062   short64  CASE1-7 z3268988  R    5:08:11      1 ec06b01
+    
+the 'R' means it's running.  'C means it's cancelled (or finished).
+
+To see when your job will be started:
+    
+    squeue --start -j <jobnumber>
     
 To delete a job:
     
