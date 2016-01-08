@@ -78,7 +78,7 @@ The following instructions allow you to install (download and compile) all requi
     
 If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
 
-2. If you have a Redback or Moose directory that [i]doesn't[/i] contain the respective code, the script will fail.
+2. If you have a Redback or Moose directory that _doesn't_ contain the respective code, the script will fail.
 
 ## Producing a stable version for others to use
 The script `install.sh` can be touched (to your own risks!) to produce a "stable" version (for example in `/home/z3506778`) of Moose and Redback that will be used by other users. To do so:
