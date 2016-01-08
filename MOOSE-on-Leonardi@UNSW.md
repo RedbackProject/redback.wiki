@@ -56,9 +56,9 @@ For job optimization, the following may be useful (to be expanded on):
 
 The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
 * copy the following files from `redback/installation/Leonardi` to your home directory on Leonardi:
+ *  `install.sh`
  *  `moose-dev-gcc`
  *  `test_redback.pbs`
- *  `install.sh`
 * Edit `install.sh`. Change the value (0 or 1) of the three following flags at the top of the file, depending on what you want to do. The defaults (all three values set to 1) installs everything.
  * `DO_INSTALL_PREREQUISITES=0` to (not) install petsc 
  * `DO_COMPILE_LIBMESH=0` to (not) install libmesh
