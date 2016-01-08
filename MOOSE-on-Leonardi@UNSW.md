@@ -54,17 +54,16 @@ For job optimization, the following may be useful (to be expanded on):
     
 # Compiling Moose
 
-Look under Redback/installation/Leonardi.
-The following instructions only work when starting from a clean slate. If you already have some components installed, you need to edit the `install.sh` script accordingly. It contains 3 flags (values 0 or 1) for you to edit at the top of the file depending on what you want to do:
-* `DO_INSTALL_PREREQUISITES=0` 
-* `DO_COMPILE_LIBMESH=0`
-* `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0`
-
-* copy the following files in your home directory on Leonardi:
- *  `install.sh`
+The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
+* copy the following files from `redback/installation/Leonardi` to your home directory on Leonardi:
  *  `moose-dev-gcc`
  *  `.moose-profile`
  *  `test_redback.pbs`
+ *  `install.sh`
+* Edit `install.sh`. Change the value (0 or 1) of the three following flags at the top of the file, depending on what you want to do. The defaults (all three values set to 1) installs everything.
+ * `DO_INSTALL_PREREQUISITES=0` 
+ * `DO_COMPILE_LIBMESH=0`
+ * `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0`
 * make `install.sh` executable with `chmod u+x install.sh`
 * run `install.sh` with `./install.sh` This should take about 45min.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
