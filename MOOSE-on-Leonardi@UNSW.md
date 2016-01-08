@@ -1,6 +1,6 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it. Here's a short table of contents:
 
-* [How to use Leonardi](#user-content-how-to-use-Leonardi)
+* [How to use Leonardi](#user-content-how-to-use-leonardi)
 * [Compiling/Updating Moose](#compiling_moose)
 * [Running Moose](#running_moose)
 
