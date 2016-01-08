@@ -25,3 +25,5 @@ We are working towards merging our code upstream:
 **Publications** 
 
 See the list of [Publications](Publications) that are using Redback.
+
+[clang-complete](redback/.clang_complete)
