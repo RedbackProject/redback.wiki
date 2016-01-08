@@ -66,7 +66,7 @@ The following instructions allow you to install (download and compile) all requi
 * `chmod u+x install.sh` to make that file executable.
 * `./install.sh` to run the script. This should take about 45min. Note that this script *is* meant to be executed on the head nodes as the blades don't have CMake installed.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
-* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs`, `install.sh` and `bench_THMC_CC_out.e`.
+* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`.
 
 ## Known problems
 You might experience a pause in the script with the following prompt:
