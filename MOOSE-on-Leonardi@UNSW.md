@@ -1,12 +1,10 @@
-Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it.
+Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it. Here's a short table of contents:
 
-Table of Contents:
-* [How to use Leonardi](#how_to_use_leonardi)
+* [How to use Leonardi](#user-content-how-to-use-Leonardi)
 * [Compiling/Updating Moose](#compiling_moose)
 * [Running Moose](#running_moose)
 
 
-<a name="how_to_use_leonardi"/>
 # How to use Leonardi
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
