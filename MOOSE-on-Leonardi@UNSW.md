@@ -96,3 +96,10 @@ qsub <jobfile_that_contains_your_simulation>
 ## Running your own compiled version
 Once you have a clean version installed in your own directory (instructions above), you can submit simulations to the queue by following the example described in the job file `Redback/doc/Leonardi/test_redback.pbs`
 
+Basically it boils down to 
+    
+    module load rocks-openmpi
+    module load opt-python
+    cd <working_dir>
+    mpirun -n <nb_procs> <path_to_redback-opt> -i <input_file.i>
+    
