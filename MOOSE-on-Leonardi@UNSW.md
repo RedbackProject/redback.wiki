@@ -62,6 +62,15 @@ The following instructions only work when starting from a clean slate. If you al
 
 `install.sh` goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
+You might experience a pause in the script with the following prompt:
+    
+    ATTENTION! pax archive volume change required.
+    Ready for archive volume: 1
+    Input archive name or "." to quit pax.
+    Archive name >
+    
+If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
+
 # Updating Moose
 
 
