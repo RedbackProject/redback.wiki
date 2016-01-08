@@ -57,7 +57,6 @@ For job optimization, the following may be useful (to be expanded on):
 The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
 * copy the following files from `redback/installation/Leonardi` to your home directory on Leonardi:
  *  `moose-dev-gcc`
- *  `.moose-profile`
  *  `test_redback.pbs`
  *  `install.sh`
 * Edit `install.sh`. Change the value (0 or 1) of the three following flags at the top of the file, depending on what you want to do. The defaults (all three values set to 1) installs everything.
@@ -67,7 +66,7 @@ The following instructions allow you to install (download and compile) all requi
 * make `install.sh` executable with `chmod u+x install.sh`
 * run `install.sh` with `./install.sh` This should take about 45min.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
-* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`. Note that `.moose-profile` should stay!
+* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`.
 
 `install.sh` goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
