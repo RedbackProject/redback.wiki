@@ -86,12 +86,14 @@ The script `install.sh` can be touched (to your own risks!) to produce a "stable
 # Running Moose or Redback
 
 ## Running the precompiled version
-the specific details are subject to change because it's not set up yet!
-
-Probably it will be like this:
-
-module load thomas/moose_module
-qsub <jobfile_that_contains_your_simulation>
+There are recommended "stable" versions of Moose and Redback (in Thomas' directory) to use for anyone who doesn't need to compile their own. See an example job script in XXX. Basically it boils down to 
+    
+    module load rocks-openmpi
+    module load opt-python
+    export STABLE_MOOSE_ROOT_DIR=/home/z3506778
+    cd <working_dir>
+    mpirun -n <nb_procs> $STABLE_MOOSE_ROOT_DIR/projects/redback/redback-opt -i <input_file.i>
+    
 
 ## Running your own compiled version
 Once you have a clean version installed in your own directory (instructions above), you can submit simulations to the queue by following the example described in the job file `Redback/doc/Leonardi/test_redback.pbs`
