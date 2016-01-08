@@ -55,7 +55,11 @@ For job optimization, the following may be useful (to be expanded on):
 # Compiling Moose
 
 Look under Redback/installation/Leonardi.
-The following instructions only work when starting from a clean slate. If you already have some components installed, you need to edit the `install.sh` script accordingly.
+The following instructions only work when starting from a clean slate. If you already have some components installed, you need to edit the `install.sh` script accordingly. It contains 3 flags (values 0 or 1) for you to edit at the top of the file depending on what you want to do:
+* `DO_INSTALL_PREREQUISITES=0` 
+* `DO_COMPILE_LIBMESH=0`
+* `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0`
+
 * copy the following files in your home directory on Leonardi:
  *  `install.sh`
  *  `moose-dev-gcc`
