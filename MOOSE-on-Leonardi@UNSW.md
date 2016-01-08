@@ -67,6 +67,7 @@ The following instructions allow you to install (download and compile) all requi
 * make `install.sh` executable with `chmod u+x install.sh`
 * run `install.sh` with `./install.sh` This should take about 45min.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
+* Clean up. You can now delete the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`. Note that `.moose-profile` should stay!
 
 `install.sh` goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
