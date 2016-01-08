@@ -2,10 +2,13 @@ Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page do
 
 Table of Contents:
 * [How to use Leonardi](#How to use Leonardi)
+* [How to use Leonardi](#How-to-use-Leonardi)
 * [Compiling/Updating Moose](#Compiling Moose)
 * [Running Moose](#Running Moose)
 
-# How to use Leonardi
+
+
+(#How-to-use-Leonardi)
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
 We also have a tutorial introducing you to Linux and HPC in general: http://cfdlab.unsw.wikispaces.net/file/detail/hpc-tutorial-gsoe9400.pptx
