@@ -63,10 +63,10 @@ The following instructions allow you to install (download and compile) all requi
  * `DO_INSTALL_PREREQUISITES=0` to (not) install petsc 
  * `DO_COMPILE_LIBMESH=0` to (not) install libmesh
  * `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0` to (not) install/update Moose and Redback
-* make `install.sh` executable with `chmod u+x install.sh`
-* run `install.sh` with `./install.sh` This should take about 45min.
+* `chmod u+x install.sh` to make that file executable.
+* `./install.sh` to run the script. This should take about 45min.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
-* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`.
+* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs`, `install.sh` and `bench_THMC_CC_out.e`.
 
 `install.sh` goes through setting up the dependencies, then Moose and Redback. Note that this script is meant to be executed on the head nodes as the blades don't have CMake installed.
 
