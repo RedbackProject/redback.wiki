@@ -7,7 +7,7 @@ Table of Contents:
 * [Running Moose](#Running Moose)
 
 
-
+# How to use Leonardi
 (#How-to-use-Leonardi)
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
