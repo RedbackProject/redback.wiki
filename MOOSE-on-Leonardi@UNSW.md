@@ -1,5 +1,10 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it.
 
+Table of Contents:
+* [How to use Leonardi](# How to use Leonardi)
+* [Compiling/Updating Moose](# Compiling Moose)
+* [Running Moose](# Running Moose)
+
 # How to use Leonardi
 This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
 
@@ -70,9 +75,6 @@ You might experience a pause in the script with the following prompt:
     Archive name >
     
 If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
-
-# Updating Moose
-
 
 # Running Moose
 
