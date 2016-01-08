@@ -5,6 +5,6 @@ Just to keep track of some of the developments
 
 All the other branches are temporary and tackle specific features. Check the issues corresponding to the branch numbers for further details.
 
-(Test)[#test]
+[Test](#test)
 
 # test
