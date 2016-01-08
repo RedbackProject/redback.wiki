@@ -69,7 +69,7 @@ The following instructions allow you to install (download and compile) all requi
 * Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`.
 
 ## Known problems
-You might experience a pause in the script with the following prompt:
+1. You might experience a pause in the script with the following prompt:
     
     ATTENTION! pax archive volume change required.
     Ready for archive volume: 1
@@ -77,6 +77,8 @@ You might experience a pause in the script with the following prompt:
     Archive name >
     
 If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
+
+2. If you have a Redback or Moose directory that [i]doesn't[/i] contain the respective code, the script will fail.
 
 ## Producing a stable version for others to use
 The script `install.sh` can be touched (to your own risks!) to produce a "stable" version (for example in `/home/z3506778`) of Moose and Redback that will be used by other users. To do so:
