@@ -61,9 +61,9 @@ The following instructions allow you to install (download and compile) all requi
  *  `test_redback.pbs`
  *  `install.sh`
 * Edit `install.sh`. Change the value (0 or 1) of the three following flags at the top of the file, depending on what you want to do. The defaults (all three values set to 1) installs everything.
- * `DO_INSTALL_PREREQUISITES=0` to install or not pets
- * `DO_COMPILE_LIBMESH=0` to install libmesh
- * `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0` to install/update Moose and Redback
+ * `DO_INSTALL_PREREQUISITES=0` to (not) install petsc 
+ * `DO_COMPILE_LIBMESH=0` to (not) install libmesh
+ * `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0` to (not) install/update Moose and Redback
 * make `install.sh` executable with `chmod u+x install.sh`
 * run `install.sh` with `./install.sh` This should take about 45min.
 * Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
