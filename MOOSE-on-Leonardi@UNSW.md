@@ -2,8 +2,8 @@ Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page do
 
 Table of Contents:
 * [How to use Leonardi](#how_to_use_leonardi)
-* [Compiling/Updating Moose](#Compiling Moose)
-* [Running Moose](#Running Moose)
+* [Compiling/Updating Moose](#compiling_moose)
+* [Running Moose](#running_moose)
 
 
 <a name="how_to_use_leonardi"/>
@@ -54,6 +54,7 @@ For job optimization, the following may be useful (to be expanded on):
     Sacct
     Scontrol show job
     
+<a name="compiling_moose"/>
 # Compiling Moose
 
 Look under Redback/installation/Leonardi.
@@ -78,6 +79,7 @@ You might experience a pause in the script with the following prompt:
     
 If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
 
+<a name="running_moose"/>
 # Running Moose
 
 ## Running the precompiled version
