@@ -82,7 +82,6 @@ If this is the case, just type a dot (".") and press enter to continue. This pro
 The script `install.sh` can be touched (to your own risks!) to produce a "stable" version (for example in `/home/z3506778`) of Moose and Redback that will be used by other users. To do so:
 * edit `install.sh` to change the INSTALL_ROOT_DIR variable to `~/stable_MOOSE` for example.
 * run the script as described above to install everything needed
-* edit `moose-dev-gcc` to `set base_path /home/z3506778/stable_MOOSE/moose-compilers`
 
 # Running Moose
 
