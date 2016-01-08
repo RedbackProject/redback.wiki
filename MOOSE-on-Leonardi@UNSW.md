@@ -55,7 +55,7 @@ For job optimization, the following may be useful (to be expanded on):
 # Compiling Moose
 
 The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
-* copy the following files from `redback/installation/Leonardi` to your home directory on Leonardi:
+* copy the following files from [doc/installation/Leonardi](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi) to your home directory on Leonardi:
  *  `install.sh`
  *  `moose-dev-gcc`
  *  `test_redback.pbs`
@@ -86,7 +86,7 @@ The script `install.sh` can be touched (to your own risks!) to produce a "stable
 # Running Moose or Redback
 
 ## Running the precompiled version
-There are recommended "stable" versions of Moose and Redback (in Thomas' directory) to use for anyone who doesn't need to compile their own. See an example job script [doc/Leonardi/test-stable-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-stable-redback.pbs). Basically it boils down to 
+There are recommended "stable" versions of Moose and Redback (in Thomas' directory) to use for anyone who doesn't need to compile their own. See an example job script [doc/installation/Leonardi/test-stable-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-stable-redback.pbs). Basically it boils down to 
     
     module load rocks-openmpi
     module load opt-python
@@ -96,7 +96,7 @@ There are recommended "stable" versions of Moose and Redback (in Thomas' directo
     
 
 ## Running your own compiled version
-Once you have a clean version installed in your own directory (instructions above), you can submit simulations as jobs to the queue by following the example described in the job file [doc/Leonardi/test-own-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-own-redback.pbs)
+Once you have a clean version installed in your own directory (instructions above), you can submit simulations as jobs to the queue by following the example described in the job file [doc/installation/Leonardi/test-own-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-own-redback.pbs)
 
 Basically it boils down to 
     
