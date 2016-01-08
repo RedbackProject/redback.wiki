@@ -2,7 +2,7 @@ Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page do
 
 * [How to use Leonardi](#user-content-how-to-use-leonardi)
 * [Compiling/Updating Moose](#user-content-compiling-moose)
-* [Running Moose](#user-content-running-moose)
+* [Running Moose/Redback](#user-content-running-moose-or-redback)
 
 
 # How to use Leonardi
@@ -83,7 +83,7 @@ The script `install.sh` can be touched (to your own risks!) to produce a "stable
 * edit `install.sh` to change the INSTALL_ROOT_DIR variable to `~/stable_MOOSE` for example.
 * run the script as described above to install everything needed
 
-# Running Moose
+# Running Moose or Redback
 
 ## Running the precompiled version
 the specific details are subject to change because it's not set up yet!
@@ -94,7 +94,5 @@ module load thomas/moose_module
 qsub <jobfile_that_contains_your_simulation>
 
 ## Running your own compiled version
-Once we have a clean version of install.sh, you will be able to run that in your own folder to generate a compiled Moose environment.
+Once you have a clean version installed in your own directory (instructions above), you can submit simulations to the queue by following the example described in the job file `Redback/doc/Leonardi/test_redback.pbs`
 
-# Running Redback
-Redback/doc/Leonardi/test_redback.pbs is an example job to run a simulation using Redback.
