@@ -52,6 +52,11 @@ For job optimization, the following may be useful (to be expanded on):
     Sacct
     Scontrol show job
     
+# How to transfer files To/From Leonardi
+We use FileZilla (be careful of the bundled adware!  Don't use the Sourceforge installer).
+
+Do NOT use FireFTP.  It causes file corruption.
+
 # Compiling Moose
 
 The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
