@@ -12,7 +12,7 @@ We also have a tutorial introducing you to Linux and HPC in general: http://cfdl
 
 Connect to the cluster for example (using your proper zID) with
     
-    ssh <username; e.g. z123456>@leonardi.eng.unsw.edu.au
+    ssh <username>; e.g. z123456>@leonardi.eng.unsw.edu.au
     
 To run MOOSE/Redback jobs on Leonardi, more fancy scripting tips can be found:
 * [regarding PBS](https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables) (external link)
