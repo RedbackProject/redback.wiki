@@ -8,6 +8,7 @@
     git clone https://github.com/pou036/redback.git
     cd ~/projects/redback
     git checkout master
+    git pull
 
 ### Compile
 
