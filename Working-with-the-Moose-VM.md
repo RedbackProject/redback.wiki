@@ -18,7 +18,7 @@ You may find that you don't have enough space on the VM (or get an eror message 
 1. Make a copy of the VM.  You will be playing with partition tools, and if you stuff up, you could lose all your data.  Back up first!
 2. Shut down your VM cleanly.  NOT Pause.
 3. In VMware player, select your vm -> edit virtual machine settings -> hard disk -> increase it to what you want.
-You are not done yet!  You've increased the size of the virtual hard-drive of the VM, but not its partition.
+You are not done yet: you've increased the size of the virtual hard-drive of the VM, but not its partition.
 4. Start up the VM, install 'GParted' through the package manager.   The password is moose.
 5. enter this in the command console to turn off the swap file (The password is moose):
   
