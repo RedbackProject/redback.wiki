@@ -6,7 +6,7 @@ It runs Linux Mint.
 
 ## Redback VM
 
-We've made a Redback VM, based on the one from Moose, but with Moose, Redback and Filezilla already installed.  The plan is to give it to students in Geomechanics A.
+We've made a Redback VM, based on the one from Moose, but with Moose, Redback and Filezilla already installed.  The plan is to give it to students enrolled in Geomechanics A.
 
 You will need VMWare Player to run the VM.  It is free from VMWare.
 
