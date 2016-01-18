@@ -18,6 +18,7 @@ Here are some other useful pages
 * (Partial) [RedbackBranches](List of Redback branches) to keep track of current developments
 * A [list of things that need to be done](list of things that need to be done).
 * [Setting up Atom](Setting up Atom)
+* [Working with the Moose VM](Working with the Moose VM)
 
 We are working towards merging our code upstream:
 * Passing [the preliminary tests](Passing moose_tests)
