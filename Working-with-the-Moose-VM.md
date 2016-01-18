@@ -17,9 +17,9 @@ You are not done yet!  You've increased the size of the virtual hard-drive of th
 
 4. Start up the VM, install 'GParted' through the package manager.   The password is moose.
 5. enter this in the command console to turn off the swap file:
-
-sudo swapoff -a
-
+    
+    sudo swapoff -a
+    
 The password is moose.
 
 6. Start Gparted.  Delete the swap file partition.  This is the *second* partition from the left, the one marked linux-swap.  To do this:
@@ -29,13 +29,14 @@ Right-click on /dev/sda2/ 'extended', then click Delete.
 
 Now expand the left-most partition to cover the whole drive: 
 
-Right click on /dev/sda1, click Resize/Remove, and enter '0' in the Free Space Following box.  This should calculate the New size automatically.  Click Resize.
+Right click on /dev/sda1, click Resize/Remove, and enter '0' in the Free Space Following box.  This should calculate the New size automatically.  
+Click Resize.
 
 7. If you do this right, the bottom of GParted should say something like:
 
-x Delete Logical Partition (linux-swap, 4.00 GiB) from /dev/sda
-x Delete /dev/sda2 (extended, 4.0 GiB) from /dev/sda
--> Grow /dev/sda1 from 16.00 GiB to 240.00 GiB (or however much you set it!)
+    x Delete Logical Partition (linux-swap, 4.00 GiB) from /dev/sda
+    x Delete /dev/sda2 (extended, 4.0 GiB) from /dev/sda
+    -> Grow /dev/sda1 from 16.00 GiB to 240.00 GiB (or however much you set it!)
 
 Now press the Apply All Operations button.  It's the arrow underneath the Help button.
 
@@ -43,6 +44,6 @@ Now press the Apply All Operations button.  It's the arrow underneath the Help b
 
 9. Install software that lets you have a swap file without using a separate swap file partition:
 
-sudo apt-get install dphys-swapfile
+    sudo apt-get install dphys-swapfile
 
 10. Reboot again and you're done!
