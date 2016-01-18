@@ -4,6 +4,7 @@ If you need to run Moose/Redback on your Windows laptop, you'll have to use the 
 
 It runs Linux Mint.
 
+You will need VMWare Player to run the VM.  It is free.
 
 ##Expanding the storage on your VM
 
