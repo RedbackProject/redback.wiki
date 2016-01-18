@@ -16,9 +16,9 @@ You may find that you don't have enough space on the VM (or get an eror message 
 You are not done yet!  You've increased the size of the virtual hard-drive of the VM, but not its partition.
 4. Start up the VM, install 'GParted' through the package manager.   The password is moose.
 5. enter this in the command console to turn off the swap file (The password is moose):
-    
-    sudo swapoff -a
-    
+  
+  sudo swapoff -a
+  
 6. Start Gparted.  Delete the swap file partition.  This is the *second* partition from the left, the one marked linux-swap.  To do this:
 Right-click on 'linux-swap', then click Delete.
 Right-click on /dev/sda2/ 'extended', then click Delete.
