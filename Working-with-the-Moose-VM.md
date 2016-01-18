@@ -1,6 +1,6 @@
 ## Moose VM
 
-The Moose project provides a virtual machine image for PCs running Windows.  Unfortunately, you'll still have to install Moose on it yourself.
+As Moose supports only Linux and OSX, the Moose project provides a virtual machine image for PCs running Windows.  Unfortunately, you'll still have to install Moose on it yourself.
 
 It runs Linux Mint.
 
