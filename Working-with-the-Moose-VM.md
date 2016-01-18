@@ -31,10 +31,10 @@ Click Resize.
     x Delete Logical Partition (linux-swap, 4.00 GiB) from /dev/sda
     x Delete /dev/sda2 (extended, 4.0 GiB) from /dev/sda
     -> Grow /dev/sda1 from 16.00 GiB to 240.00 GiB (or however much you set it!)
-Now press the Apply All Operations button.  It's the arrow underneath the Help button.
-9. Reboot.
-10. Install software that lets you have a swap file without using a separate swap file partition:
+9. Until this point, nothing has actually changed on the partitions.  This step applies all your changes.  Press the Apply All Operations button.  It's the arrow underneath the Help button.
+10. Reboot.
+11. Install software that lets you have a swap file without using a separate swap file partition:
     
     sudo apt-get install dphys-swapfile
     
-10. Reboot again and you're done!
+12. Reboot again and you're done!
