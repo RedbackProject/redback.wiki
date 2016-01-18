@@ -1,6 +1,6 @@
 # Redback VM
 
-If you need to run Moose/Redback on your Windows laptop, you'll have to use the Redback VM.  It is a custom-built VM, based on the one on the Moose page, but with Redback and Filezilla already on it.
+If you need to run Moose/Redback on your Windows laptop, you'll have to use the Redback Virtual Machine image.  It is a custom-built virtual machine, based on the one on the Moose page, but with Redback and Filezilla already on it.
 
 It runs Linux Mint.
 
