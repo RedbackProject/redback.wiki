@@ -33,7 +33,7 @@ Click Resize.
     
     x Delete /dev/sda2 (extended, 4.0 GiB) from /dev/sda
     
-    -> Grow /dev/sda1 from 16.00 GiB to 240.00 GiB (or however much you set it!)
+    -> Grow /dev/sda1 from 16.00 GiB to 240.00 GiB (or however much you set it)
     
 9. Until this point, nothing has actually changed on the partitions.  This step applies all your changes.  Press the Apply All Operations button.  It's the arrow underneath the Help button.
 10. Reboot.
