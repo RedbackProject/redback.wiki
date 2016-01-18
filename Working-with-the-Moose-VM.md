@@ -43,7 +43,7 @@ Now press the Apply All Operations button.  It's the arrow underneath the Help b
 8. Reboot.
 
 9. Install software that lets you have a swap file without using a separate swap file partition:
-
+    
     sudo apt-get install dphys-swapfile
-
+    
 10. Reboot again and you're done!
