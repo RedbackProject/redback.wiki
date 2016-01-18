@@ -1,10 +1,15 @@
-# Redback VM
+## Moose VM
 
-If you need to run Moose/Redback on your Windows laptop, you'll have to use the Redback Virtual Machine image.  It is a custom-built virtual machine, based on the one on the Moose page, but with Redback and Filezilla already on it.
+The Moose project provides a virtual machine image for PCs running Windows.  Unfortunately, you'll still have to install Moose on it yourself.
 
 It runs Linux Mint.
 
-You will need VMWare Player to run the VM.  It is free.
+## Redback VM
+
+We've made a Redback VM, based on the one from Moose, but with Moose, Redback and Filezilla already installed.  The plan is to give it to students in Geomechanics A.
+
+You will need VMWare Player to run the VM.  It is free from VMWare.
+
 
 ##Expanding the storage on your VM
 
