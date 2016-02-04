@@ -23,7 +23,7 @@ Similar, but for *.i moose input files.  Install from atom; no config needed.
 ###Clang-format:  
 This is a tool that auto-formats your code.  It is customizable by having a .clang_format file in your project's root folder.  
 
-Note that it will not produce code that is 100% moose-compliant (more like 80%), so you’ll need to tweak it after you’ve ran it.  
+Note that it will not produce code that is 100% moose-compliant (more like 80%).  To produce 100% compliant code, instead run `./formatter.sh` (see [this page](https://github.com/pou036/redback/wiki/Passing-moose_tests)).
 
 ####Installation:  
 First, install the plugin from atom.  Then go to Atom->Preferences->Clang-format:
