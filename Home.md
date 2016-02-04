@@ -25,4 +25,4 @@ We are working towards merging our code upstream:
 
 **Publications** 
 
-See the list of [Publications](Publications) that are using Redback.
+See the list of [Publications](RedbackPublications) that are using Redback.
