@@ -4,7 +4,6 @@
 
 ##Versions:  
 Atom: latest  
-Linter: 1.2.4 (to preserve compatibility with linter-moose).
 
 ##Plugins:
 
