@@ -38,7 +38,7 @@ setting this to localhost seems to resolve the problem, but may break other thin
 
 We use Atom for coding.  [Here's a guide on setting it up with some useful plugins] (setting up atom).
 
-We use SourceTree for syncing with Github.
+We use [SourceTree](https://www.sourcetreeapp.com/) for syncing with Github.
 
 Most development is done on OSX.
 
