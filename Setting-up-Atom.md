@@ -35,21 +35,6 @@ First, install the plugin from atom.  Then go to Atom->Preferences->Clang-format
 ####To Use:  
 with the plugin installed, go to Packages->Clang-format->Format to format your code.
 
-
-###Linter: 
-
-Install from Atom.  This is required for Linter-clang.
-
-###Linter-Clang:
-
-Install from Atom.  This gives in-line error detection for your .C and .h files.
-
-#### Configuration:
-
-After it is installed, click on Atom->Preferences->Packages-> Linter-clang; add the following line to the `Clang Included Paths` in the settings menu:
-
-`~/projects/moose; ~/projects/redback`
-
 ###Switch-header-source:  
 
 This lets you switch between .h and .C files within a project quickly.
