@@ -41,3 +41,5 @@ We use Atom for coding.  [Here's a guide on setting it up with some useful plugi
 We use SourceTree for syncing with Github.
 
 Most development is done on OSX.
+
+We also have a [VM](Working with the Moose VM), if you need to work from a Windows machine.
