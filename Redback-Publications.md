@@ -1,4 +1,4 @@
-Core publications:
+Core Publications
 
 1. Poulet T. and E. Veveakis, 2016. A viscoplastic approach for pore collapse in saturated soft rocks using REDBACK: an open-source parallel simulator for Rock mEchanics with Dissipative feedBACKs, _Computers and Geotechnics_, 74, 211-221, doi:10.1016/j.compgeo.2015.12.015
 
