@@ -8,4 +8,4 @@
 
 1. Paesold M., A. Bassom, K. Regenauer-Lieb and E. Veveakis, 2016. Conditions for the localization of plastic deformation in temperature sensitive visco-plastic materials, J. Mech. Mat. Structures, in press
 
-<font size="6">This is some text!</font>
+<font size="3">This is some text!</font>
