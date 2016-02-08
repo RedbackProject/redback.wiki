@@ -48,8 +48,6 @@ Similar to above, this makes it easier to have many tabs open, by coloring them 
 ####Installation:
 Install from atom.  You will also need to edit the config file in `~/.atom/packages/lucid-tabs/styles/lucid-tabs.less`; here's mine:
     
-    @import "lucid-mixins";
-    
     .lucid-tab('.c', rgb(60, 120, 168));
     .lucid-tab('.C', rgb(60, 120, 168));
     .lucid-tab('.h', rgb(252,128,27));
