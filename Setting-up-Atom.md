@@ -79,6 +79,7 @@ You can switch the fonts from the package's Settings menu.
 Running the compiler will produce various files that clutter the tree view.  To hide them:
 
 Atom->Preferences->Packages->Tree View->Settings->tick 'Hide Ignored Names'.
-Settings->Edit the Ignored Names box.  Here's mine:
+
+Then go to Settings->Edit the Ignored Names box.  Here's mine:
     
     .git, .hg, .svn, .DS_Store, ._*, Thumbs.db, *.lo, *.d, *.o
