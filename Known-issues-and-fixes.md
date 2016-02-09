@@ -3,7 +3,9 @@
 See this thread: https://groups.google.com/forum/#!topic/moose-users/VzU3yapallM
 
 To fix, uninstall PyQt4:
-OSX: `sudo conda uninstall pyqt`
+OSX: 
+    
+    sudo conda uninstall pyqt
 
 Linux/VM: 
     
