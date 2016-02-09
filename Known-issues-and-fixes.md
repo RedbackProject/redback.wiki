@@ -1,4 +1,4 @@
-##The postprocessor in PEACOCK doesn't work!
+###The postprocessor in Peacock doesn't work
 
 See this thread: https://groups.google.com/forum/#!topic/moose-users/VzU3yapallM
 
