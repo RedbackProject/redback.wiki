@@ -10,5 +10,5 @@ OSX:
 
 Linux/VM: 
     
-    cd opt/moose/miniconda
+    cd ~/../../opt/moose/miniconda
     sudo ./conda uninstall pyqt
