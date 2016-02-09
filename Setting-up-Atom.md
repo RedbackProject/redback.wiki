@@ -73,3 +73,12 @@ It's important that the code looks nice, because you'll be staring at it all day
 Install from atom.  
 ####To use:
 You can switch the fonts from the package's Settings menu.
+
+### Making Atom hide various unimportant files in tree view
+
+Running the compiler will produce various files that clutter the tree view.  To hide them:
+
+Atom->Preferences->Packages->Tree View->Settings->tick 'Hide Ignored Names'.
+Settings->Edit the Ignored Names box.  Here's mine:
+    
+    .git, .hg, .svn, .DS_Store, ._*, Thumbs.db, *.lo, *.d, *.o
