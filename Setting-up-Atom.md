@@ -80,6 +80,6 @@ Running the compiler will produce various files that clutter the tree view.  To 
 
 Atom->Preferences->Packages->Tree View->Settings->tick 'Hide Ignored Names'.
 
-Then go to Settings->Edit the Ignored Names box.  Here's mine:
+Then go to Settings->edit the Ignored Names list.  Here's mine:
     
     .git, .hg, .svn, .DS_Store, ._*, Thumbs.db, *.lo, *.d, *.o
