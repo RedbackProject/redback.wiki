@@ -6,5 +6,6 @@ To fix, uninstall PyQt4:
 OSX: `sudo conda uninstall pyqt`
 
 Linux/VM: 
-`cd opt/moose/miniconda`
-`sudo ./conda uninstall pyqt`
+    
+    cd opt/moose/miniconda
+    sudo ./conda uninstall pyqt
