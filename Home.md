@@ -20,6 +20,7 @@ Here are some other useful pages
 * [Setting up Atom](Setting up Atom)
 * [Working with the Moose VM](Working with the Moose VM)
 * [Known issues and fixes](Known issues and fixes)
+* [Redback users group](https://groups.google.com/forum/#!forum/redback-users)
 
 We are working towards merging our code upstream:
 * Passing [the preliminary tests](Passing moose_tests)
