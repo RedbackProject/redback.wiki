@@ -15,8 +15,8 @@ This is described in http://mooseframework.org/wiki/PhysicsModules/PhaseField/Im
 Instead of using variables that are not always pointing to the right folders that we need, you need to find the absolute path of the include and the lib folder of VTK.
 The paths should look like this:
 
-*Include: `--with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3`
-*Lib: `--with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib`
+* Include: `--with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3`
+* Lib: `--with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib`
 
 The paths are changing depending on your OS or your version of MOOSE.
 To find them, try to open these folders and look where .h (for include) or .dylib (for lib) are located.
