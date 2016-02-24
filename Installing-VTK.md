@@ -5,8 +5,9 @@ VTK will be installed when compiling Libmesh with the right options.
 
 ## Installation Commands
 The official way of installing VTK is as follow
-cd ~/projects/moose/scripts
-./update_and_rebuild_libmesh.sh --with-vtk-include=$VTKINCLUDE_DIR --with-vtk-lib=$VTKLIB_DIR
+    cd ~/projects/moose/scripts
+    ./update_and_rebuild_libmesh.sh --with-vtk-include=$VTKINCLUDE_DIR --with-vtk-lib=$VTKLIB_DIR
+
 This is described in http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
 
 ## Manual Installation
