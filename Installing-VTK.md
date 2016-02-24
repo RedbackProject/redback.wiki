@@ -12,11 +12,11 @@ The official way of installing VTK is as follow:
 This is described in http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
 
 ## Manual Installation
-
-instead of using variables that are not always pointing to the right paths, you need to find the location of the include and the lib folder of VTK.
+Instead of using variables that are not always pointing to the right folders that we need, you need to find the absolute path of the include and the lib folder of VTK.
 The paths should look like this:
---with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3
---with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib
+
+*Include: `--with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3`
+*Lib: `--with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib`
 
 The paths are changing depending on your OS or your version of MOOSE.
 To find them, try to open these folders and look where .h (for include) or .dylib (for lib) are located.
