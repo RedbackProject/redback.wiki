@@ -1,4 +1,4 @@
-MOOSE already possesses the functionality to read a stack of CT scan images and create the corresponding mesh through its [ImageReader](http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/). But the following paragraph explained why MOOSE's module is limited.
+MOOSE already possesses the functionality to read a stack of CT scan images and create the corresponding mesh through its [ImageReader](http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/). But the following paragraph explains why MOOSE's module is limited.
 
 ##MOOSE ImageSubdomain
 With using the function [ImageSubdomain](https://github.com/idaholab/moose/blob/devel/framework/src/meshmodifiers/ImageSubdomain.C), MOOSE create a mesh of the stack of CT-scan Images with 2 blocks, the pore space and the grains.
