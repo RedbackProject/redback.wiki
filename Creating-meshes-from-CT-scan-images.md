@@ -1,6 +1,6 @@
 MOOSE already possesses the functionality to read a stack of CT scan images and create the corresponding mesh through its [ImageReader](http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/). But the following paragraph explained why MOOSE's module is limited.
 
-##MOOSE IMAGESUBDOMAIN
+##MOOSE ImageSubdomain
 With using the function [ImageSubdomain](https://github.com/idaholab/moose/blob/devel/framework/src/meshmodifiers/ImageSubdomain.C), MOOSE create a mesh of the stack of CT-scan Images with 2 blocks, the pore space and the grains.
 
 Two parameters can be chosen by the user:
@@ -13,15 +13,13 @@ Mesh coarsening is an important aspect in simulation with CT-scan images. We wan
 
 This is why I would recommend to use REDBACK Image Reader in order to get the full panel of functionalities.
 
-##REDBACK IMAGE READER
-###INSTALLATION
+##REDBACK Image Reader
+###Installation
 The first step is to [install VTK](Installing VTK).
 Then you have to run REDBACK's tests to make sure that those for ImageSubdomain are not skipped and do not fail.
 
-###USAGE
+###Usage
 
 ... (why does Martin have a different version?)
 
 (How to use Martin's version? Compile the right thing, etc.)
-
-./update_and_rebuild_libmesh.sh --with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3 --with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib
