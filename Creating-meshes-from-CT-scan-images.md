@@ -20,6 +20,4 @@ Then you have to run REDBACK's tests to make sure that those for ImageSubdomain 
 
 ###Usage
 
-... (why does Martin have a different version?)
-
-(How to use Martin's version? Compile the right thing, etc.)
+... (still in progress) ...
