@@ -21,6 +21,7 @@ Here are some other useful pages
 * [Working with the Moose VM](Working with the Moose VM)
 * [Known issues and fixes](Known issues and fixes)
 * [Redback users group](https://groups.google.com/forum/#!forum/redback-users)
+* [Creating meshes with CT scan images](Creating meshes with CT scan images)
 
 We are working towards merging our code upstream:
 * Passing [the preliminary tests](Passing moose_tests)
