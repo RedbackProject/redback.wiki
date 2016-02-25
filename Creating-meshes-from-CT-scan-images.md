@@ -13,9 +13,12 @@ Mesh coarsening is an important aspect in simulation with CT-scan images. We wan
 
 This is why I would recommend to use REDBACK Image Reader in order to get the full panel of functionalities.
 
-##INSTALLATION
+##REDBACK IMAGE READER
+###INSTALLATION
 The first step is to [install VTK](Installing VTK).
-Then you have to run REDBACK's tests to make sure that those for ImageSubdomain are passing.
+Then you have to run REDBACK's tests to make sure that those for ImageSubdomain are not skipped and do not fail.
+
+###USAGE
 
 ... (why does Martin have a different version?)
 
