@@ -25,3 +25,11 @@ Then you run the same scripts with the absolute paths instead of the variables. 
 
     cd ~/projects/moose/scripts
     ./update_and_rebuild_libmesh.sh --with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3 --with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib
+
+## Verification of sucessful installation
+Pick up to the steps after Libmesh compilation in MOOSE [Getting Started](http://mooseframework.org/getting-started/).
+
+When you run the tests, you will be able to see that some tests have been skipped.
+You will easily notice on some either `VTK!=false` or `VTK!=true`.
+
+The one that proves that VTK has been sucessfully installed is `VTK!=false`.
