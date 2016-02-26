@@ -41,8 +41,7 @@ In the second and third file you need to change the image_func paragraph like in
 This generates the file `1block_mesh.e` containing the mesh with 1block but the level of refinement/adaptivity that we want.
 
 * Run `mesh_generation_step2.i`
-This generates the file `1block_intermediate.e`
-and the file `idfile.txt` containing the list of element ids of the subdomain.
+This generates the file `idfile.txt` containing the list of element ids of the subdomain.
 
 * Run `python ~/projects/moose/modules/combined/test_image_reader_subdomain/2D/remove_duplicates.py`
 This generates the file `idfile_unique.txt` containing the list of unique element ids of the subdomain.
@@ -61,8 +60,7 @@ Same process, but the files change a bit.
 * Run `mesh_generation_3D_step1.i`
 	This generates the file `1block_mesh_3D.e`
 * Run `mesh_generation_3D_step2.i`
-	This generates the file `1block_intermediate_3D.e`
-	and the file `idfile.txt`
+	This generates the file `idfile.txt`
 * Run `python ~/projects/moose/modules/combined/test_image_reader_subdomain/2D/remove_duplicates.py`
 	This generates the file `idfile_unique.txt`
 * Run `mesh_generation_3D_step3.i`
