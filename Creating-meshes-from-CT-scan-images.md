@@ -19,6 +19,18 @@ The first step is to [install VTK](Installing VTK).
 Then you have to run REDBACK's tests to make sure that those for ImageSubdomain are not skipped and do not fail.
 
 ##Usage
+
+###Process input files
+The process to create a mesh with adapative refinement from a CT-scan image is in 4steps. These are all the input files you will need to run the process:
+* your stack of images (only 1 if 2D). See [here](creating png images from raw data) some methods of creating these images from raw data.
+* `mesh_generation_3D_step1.i`
+* `mesh_generation_3D_step2.i`
+* `remove_duplicates.py`
+* `mesh_generation_3D_step3.i`
+
+The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder _tests_ of REBACK's directory under the folder _image_subdomains_.
+
+### User parameters
 In the first file, there is many parameters that the user has to change in order to adapt to his stack of images.
 * elem_type
 * nx/y/z, x/y/zmax
