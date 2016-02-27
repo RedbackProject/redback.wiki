@@ -23,15 +23,16 @@ Then you have to run REDBACK's tests to make sure that those for ImageSubdomain 
 ###Process input files
 The process to create a mesh with adapative refinement from a CT-scan image is in 4steps. These are all the input files you will need to run the process:
 * your stack of images (only 1 if 2D). See [here](creating png images from raw data) some methods of creating these images from raw data.
-* `mesh_generation_3D_step1.i`
-* `mesh_generation_3D_step2.i`
+* `mesh_generation_step1.i`
+* `mesh_generation_step2.i`
 * `remove_duplicates.py`
-* `mesh_generation_3D_step3.i`
+* `mesh_generation_step3.i`
 
-The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder `tests` of REDBACK's directory under the folder `image_subdomains`.
+A sample of all these files can be found in the folder `tests` of REDBACK's directory under the folder `image_subdomains`.
 
 ### User parameters
-In the first file, `mesh_generation_3D_step1.i`, is all the parameters that the user has to change in order to adapt to his stack of images.
+In the first file, `mesh_generation_step1.i`, is all the parameters that the user has to change in order to adapt to his stack of images.
+* _dim_
 * _elem_type_
 * _nx/y/z, x/y/zmax:_ Size of your mesh, the x/y/z ratio must be adapted to your stack of images but you have to put the smallest ratio possible (if your sample is cubic, nx=ny=nz=1).
 * _uniform_refine:_ a uniform refinement of _x_ means MOOSE builds a mesh of _2^x_ pixels size.
@@ -43,7 +44,7 @@ the second step, adaptivity only coarsens the mesh, so you should take the highe
 
 > file_range = '0 1'
 
-In the second file `mesh_generation_3D_step2.i` the _image_func_ paragraph should be modified like explained above.
+In the second file `mesh_generation_step2.i` the _image_func_ paragraph should be modified like explained above.
 
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
@@ -51,18 +52,16 @@ If you are taking the files from the folder `tests/image_subdomains` you will ha
 After that your files have been edited, you follow these steps to obtain your mesh from your stack of images.
 The python file has to be run from your working directory.
 
-* Run `mesh_generation_3D_step1.i`.
+* Run `mesh_generation_step1.i`.
 This generates the file `1block_mesh.e`. The mesh is created with the level of refinement we want, but the grains and pore space are not separated yet.
 
-* Run `mesh_generation_3D_step2.i`.
+* Run `mesh_generation_step2.i`.
 This generates the file `idfile.txt` containing the list of element ids of the grains subdomain. This file usually may include duplicate elements.
 
 * Run `python remove_duplicates.py`.
 This generates the file `idfile_unique.txt` containing the list of unique element ids of the grains subdomain.
 
-* Run `mesh_generation_3D_step3.i`.
+* Run `mesh_generation_step3.i`.
 This generates the file `2blocks_mesh.e` containing the refined mesh with the block of pore space and the block of grains.
-
-For a 2D image, you should follow the same steps with the specific files for 2D.
 
 ### Automatic script
