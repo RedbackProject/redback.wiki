@@ -32,13 +32,13 @@ A sample of all these files can be found in the folder `tests` of REDBACK's dire
 
 ### User parameters
 In the first file, `mesh_generation_step1.i`, is all the parameters that the user has to change in order to adapt to his stack of images.
-* _dim_
+* _dim_: The process can run 2D or 3D images.
 * _elem_type_
-* _nx/y/z, x/y/zmax:_ Size of your mesh, the x/y/z ratio must be adapted to your stack of images but you have to put the smallest ratio possible (if your sample is cubic, nx=ny=nz=1).
-* _uniform_refine:_ a uniform refinement of _x_ means MOOSE builds a mesh of _2^x_ pixels size.
+* _nx/y/z, x/y/zmax_: Size of your mesh, the x/y/z ratio must be adapted to your stack of images but you have to put the smallest ratio possible (if your sample is cubic, nx=ny=nz=1).
+* _uniform_refine_: a uniform refinement of _x_ means MOOSE builds a mesh of _2^x_ pixels size.
 the second step, adaptivity only coarsens the mesh, so you should take the highest refinement in this step.
-* _Adaptivity:_ adaptative coarsening, a few parameters are modifiable in order to best adapt to your model.
-* _image_func:_ this is where you indicate the localisation of your stack of files and their names. For 2 files in the folder `stack` named `test_00.png` and `test_01.png`, the code should be:
+* _Adaptivity_: adaptative coarsening, a few parameters are modifiable in order to best adapt to your model.
+* _image_func_: this is where you indicate the localisation of your stack of files and their names. For 2 files in the folder `stack` named `test_00.png` and `test_01.png`, the code should be:
 
 > file_base = stack/test_0
 
