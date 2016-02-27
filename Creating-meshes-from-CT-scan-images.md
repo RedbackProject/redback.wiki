@@ -43,7 +43,7 @@ the second step, adaptivity only coarsens the mesh, so you should take the highe
 
 > file_range = '0 1'
 
-In the second file `mesh_generation_3D_step2.i` you need to change the _image_func_ paragraph should be modified like explained above.
+In the second file `mesh_generation_3D_step2.i` the _image_func_ paragraph should be modified like explained above.
 
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
