@@ -63,6 +63,6 @@ This generates the file `idfile_unique.txt` containing the list of unique elemen
 * Run `mesh_generation_3D_step3.i`.
 This generates the file `2blocks_mesh.e` containing the refined mesh with the block of pore space and the block of grains.
 
-For a 2D image, you should follow the same steps with the specific files for 2D images
+For a 2D image, you should follow the same steps with the specific files for 2D.
 
 ### Automatic script
