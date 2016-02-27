@@ -40,9 +40,12 @@ the second step, adaptivity only coarsens the mesh, so you should take the highe
 * _image_func:_ this is where you indicate the localisation of your stack of files and their names. For 2 files in the folder `stack` named `test_00.png` and `test_01.png`, the code should be:
 
 > file_base = stack/test_0
+
 > file_range = '0 1'
 
-In the second and third file you need to change the image_func paragraph like in the first file
+In the second file `mesh_generation_3D_step2.i` you need to change the _image_func_ paragraph should be modified like explained above.
+
+If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
 ### 2D
 * Run `mesh_generation_step1.i`
