@@ -28,23 +28,19 @@ The process to create a mesh with adapative refinement from a CT-scan image is i
 * `remove_duplicates.py`
 * `mesh_generation_3D_step3.i`
 
-The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder _tests_ of REBACK's directory under the folder _image_subdomains_.
+The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder `tests` of REBACK's directory under the folder `image_subdomains`.
 
 ### User parameters
-In the first file, there is many parameters that the user has to change in order to adapt to his stack of images.
-* elem_type
-* nx/y/z, x/y/zmax
-They must be adapted to your stack of images
-* uniform_refine
-Generated mesh builds a cubic mesh of 1pixel size. A uniform refinement of x means MOOSE builds a cubic mesh of 2^x pixels size.
+In the first file, `mesh_generation_3D_step1.i`, is all the parameters that the user has to change in order to adapt to his stack of images.
+* _elem_type_
+* _nx/y/z, x/y/zmax:_ Size of your mesh, the x/y/z ratio must be adapted to your stack of images but you have to put the smallest ratio possible (if your sample is cubic, nx=ny=nz=1).
+* _uniform_refine:_ a uniform refinement of _x_ means MOOSE builds a mesh of _2^x_ pixels size.
 the second step, adaptivity only coarsens the mesh, so you should take the highest refinement in this step.
-* marker -> coarsen
-* image_func
-This is where you indicate the localisation of your stack of files and their names
-For 2 files in the folder stack named test_00.png, test_01.png
-The last end of the paragraph sould look like this:
-file_base = stack/test_0
-file_range = '0 1'
+* _Adaptivity:_ adaptative coarsening, a few parameters are modifiable in order to best adapt to your model.
+* _image_func:_ this is where you indicate the localisation of your stack of files and their names. For 2 files in the folder `stack` named `test_00.png` and `test_01.png`, the code should be:
+
+> file_base = stack/test_0
+> file_range = '0 1'
 
 In the second and third file you need to change the image_func paragraph like in the first file
 
