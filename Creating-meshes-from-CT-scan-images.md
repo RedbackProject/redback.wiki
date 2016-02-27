@@ -48,16 +48,16 @@ In the second file `mesh_generation_3D_step2.i` the _image_func_ paragraph shoul
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
 ### Manual run
-* _Run `mesh_generation_3D_step1.i`._
-This generates the file `1block_mesh.e`. The mesh is created with the level of refinement we want, but the grains and pore space are not separated yer
+* Run `mesh_generation_3D_step1.i`.
+This generates the file `1block_mesh.e`. The mesh is created with the level of refinement we want, but the grains and pore space are not separated yet.
 
-* _Run `mesh_generation_3D_step2.i`._
-This generates the file `idfile.txt` containing the list of element ids of the subdomain.
+* Run `mesh_generation_3D_step2.i`.
+This generates the file `idfile.txt` containing the list of element ids of the grains subdomain. This file usually may include duplicate elements.
 
-* _Run `python remove_duplicates.py`._
-This generates the file `idfile_unique.txt` containing the list of unique element ids of the subdomain.
+* Run `python remove_duplicates.py`.
+This generates the file `idfile_unique.txt` containing the list of unique element ids of the grains subdomain.
 
-* _Run `mesh_generation_3D_step3.i`._
-This generates the file `2blocks_mesh.e` containing the mesh of 2blocks. The subdomain has been created.
+* Run `mesh_generation_3D_step3.i`.
+This generates the file `2blocks_mesh.e` containing the refined mesh with the block of pore space and the block of grains.
 
 ### Automatic script
