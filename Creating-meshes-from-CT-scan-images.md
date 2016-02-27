@@ -28,7 +28,7 @@ The process to create a mesh with adapative refinement from a CT-scan image is i
 * `remove_duplicates.py`
 * `mesh_generation_3D_step3.i`
 
-The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder `tests` of REBACK's directory under the folder `image_subdomains`.
+The input files _.i_ for 2D are the same without the _3D_ in the file name. A sample of all these files can be found in the folder `tests` of REDBACK's directory under the folder `image_subdomains`.
 
 ### User parameters
 In the first file, `mesh_generation_3D_step1.i`, is all the parameters that the user has to change in order to adapt to his stack of images.
@@ -47,7 +47,7 @@ In the second file `mesh_generation_3D_step2.i` the _image_func_ paragraph shoul
 
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
-### 2D
+### Manual run
 * Run `mesh_generation_step1.i`
 This generates the file `1block_mesh.e` containing the mesh with 1block but the level of refinement/adaptivity that we want.
 
@@ -65,16 +65,4 @@ This is the simulation of Navier-Stokes using the generated mesh. There might be
 It generates the file `navier.e`
 
 
-### 3D
-Same process, but the files change a bit.
-
-* Run `mesh_generation_3D_step1.i`
-	This generates the file `1block_mesh_3D.e`
-* Run `mesh_generation_3D_step2.i`
-	This generates the file `idfile.txt`
-* Run `python ~/projects/moose/modules/combined/test_image_reader_subdomain/2D/remove_duplicates.py`
-	This generates the file `idfile_unique.txt`
-* Run `mesh_generation_3D_step3.i`
-	This generates the file `2blocks_mesh_3D.e`
-* Run `simulation_3D.i`
-	It generates the file `navier_3D.e`
+### Automatic script
