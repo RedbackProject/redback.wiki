@@ -48,6 +48,9 @@ In the second file `mesh_generation_3D_step2.i` the _image_func_ paragraph shoul
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
 ### Manual run
+After that your files have been edited, you follow these steps to obtain your mesh from your stack of images.
+The python file has to be run from your working directory.
+
 * Run `mesh_generation_3D_step1.i`.
 This generates the file `1block_mesh.e`. The mesh is created with the level of refinement we want, but the grains and pore space are not separated yet.
 
@@ -59,5 +62,7 @@ This generates the file `idfile_unique.txt` containing the list of unique elemen
 
 * Run `mesh_generation_3D_step3.i`.
 This generates the file `2blocks_mesh.e` containing the refined mesh with the block of pore space and the block of grains.
+
+For a 2D image, you should follow the same steps with the specific files for 2D images
 
 ### Automatic script
