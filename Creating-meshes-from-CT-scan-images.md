@@ -22,7 +22,7 @@ Then you have to run REDBACK's tests to make sure that those for ImageSubdomain 
 
 ###Process input files
 The process to create a mesh with adapative refinement from a CT-scan image is in 4steps. These are all the input files you will need to run the process:
-* your stack of images (only 1 if 2D). See [here](creating png images from raw data) some methods of creating these images from raw data.
+* your stack of images (only 1 if 2D). See [here](Creating png images from raw data) some methods of creating these images from raw data.
 * `mesh_generation_step1.i`
 * `mesh_generation_step2.i`
 * `remove_duplicates.py`
