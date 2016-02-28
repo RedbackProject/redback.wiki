@@ -1,7 +1,7 @@
 Ct scan images are usually created in a raw format. But MOOSE is not supporting this format.
 Currently, only one type is fully supported by MOOSE Image Reader, `.png` files.
 
-This is why we show you in REDBACK some small converter scripts that can help you with the files conversion.
+This is why we show you in REDBACK some small converter scripts that can help you with the files conversion. You can then [create a mesh from this stack of images](Creating meshes from Ct scan images).
 
 ### RAW to PNG
 The file is called `raw_to_png.py` and is located in REDBACK's folder `scripts`.
