@@ -65,3 +65,10 @@ This generates the file `idfile_unique.txt` containing the list of unique elemen
 This generates the file `2blocks_mesh.e` containing the refined mesh with the block of pore space and the block of grains.
 
 ### Automatic script
+All these steps can be run at once using the script `steps.sh` (located in REDBACK's folder `tests/image_subdomains`).
+In you working directory, type in the command line of your terminal
+> bash steps.sh
+
+The end of each step is notified in your terminal but all the printed output of the runs are exported in `result.txt`. 
+
+I recommand to use this script only after making sure that the manual run is working. This script was not meant for debugging.
