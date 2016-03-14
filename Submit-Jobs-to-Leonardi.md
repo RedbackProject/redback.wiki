@@ -6,9 +6,9 @@
 
 • Run time for jobs needs to be approximated carefully. Shorter time enables your jobs to have higher queue priority, but it may kill the jobs before they finish. Longer time allows your job to run longer, i.e. better results, but may lower your priority.
 
-• After the jobs are finished, you can transfer the output files back to your computer using FileZilla to view your results.
+• After the jobs are finished, you can transfer the output files back to your computer using FileZilla to view your results. Note: Only transfer the .csv file since the .e is heavy and takes much time to transfer.
 
-• Important: you cannot run peacock on Computing Nodes. If you want to visualise your results, they need to be transferred from supercomputer to your local machine.
+• Important: you cannot run peacock on Computing Nodes. If you want to visualise your results, they need to be transferred from Leonardi to your local computer.
 
 • More info: http://leonardi.unsw.wikispaces.net/file/view/leonardi-cluster.pdf
 
