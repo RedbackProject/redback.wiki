@@ -36,7 +36,7 @@ MPID_nem_tcp_init(377).............: gethostbyname failed, boquier-ri (errno 1)
 ===================================================================================
 ```
 
-A working solution (even though not the best or cleanest, so please help improve if you can) is to edit the file `/etc/hosts` (`sudo vi /etc/hosts`) and replace the name `localhost in the `line `127.0.0.1       localhost` with the name of your machine, which you can find in the error message displayed above (in my case `boquier-ri`). In practise you should keep the line and simply comment it with a `#` sign, giving you the following content
+A working solution (even though not the best or cleanest, so please help improve if you can) is to edit the file `/etc/hosts` (`sudo vi /etc/hosts`) and replace the name `localhost` in the line `127.0.0.1   localhost` with the name of your machine, which you can find in the error message displayed above (in my case `boquier-ri`). In practise you should keep the line and simply comment it with a `#` sign, giving you the following content
  
 ```
 (...)
