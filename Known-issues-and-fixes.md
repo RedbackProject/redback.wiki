@@ -26,6 +26,7 @@ MPID_nem_init(320).................:
 MPID_nem_tcp_init(171).............: 
 MPID_nem_tcp_get_business_card(418): 
 MPID_nem_tcp_init(377).............: gethostbyname failed, boquier-ri (errno 1)
+
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
 =   PID 42430 RUNNING AT boquier-ri
