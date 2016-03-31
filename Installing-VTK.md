@@ -18,8 +18,8 @@ The paths should look like this:
 * Include: `--with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3`
 * Lib: `--with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib`
 
-The paths are changing depending on your OS or your version of MOOSE.
-To find them, try to open these folders and look where *.h* (for include) or *.dylib* (for lib) are located.
+The paths are changing depending on your OS or your version of MOOSE. 
+To find them, try to open these folders and look where *.h* (for include) or *.dylib* (for lib) are located. Note that you might also need to use the VTK directories in `/opt/moose/vtk-6.3/gcc-opt/` rather than `/opt/moose/vtk-6.3/clang-opt/`.
 
 Then you run the same scripts with the absolute paths instead of the variables. It should look like this:
 
