@@ -44,3 +44,9 @@ A working solution (even though not the best or cleanest, so please help improve
 127.0.0.1       localhost
 (...)
 ```
+
+###Use_displaced_mesh
+
+This bool can be true or false. It is used in materials, kernels, boundary conditions, postprocessors.
+It has to be turned on for running NS simulations on a displaced mesh. It has to be turned off to run simulations of mechanics (using displacement as main variables)
+WHY ?
