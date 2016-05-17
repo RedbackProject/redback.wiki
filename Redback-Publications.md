@@ -8,6 +8,6 @@ Core Publications
 
 Applications
 
-1. Peters M., M. Herwegh, M. K. Paesold, T. Poulet, K. Regenauer-Lieb and E. Veveakis, 2016. Boudinage and folding as the same energy attractor of ductile deformation, _J. Geophys. Res._, doi: 10.1002/ 2016JB012801
+1. Peters M., M. Herwegh, M. K. Paesold, T. Poulet, K. Regenauer-Lieb and E. Veveakis, 2016. Boudinage and folding as the same energy attractor of ductile deformation, _J. Geophys. Res._, doi: [10.1002/2016JB012801](http://doi.org/10.1002/2016JB012801)
 
 1. Paesold M., A. Bassom, K. Regenauer-Lieb and E. Veveakis, 2016. Conditions for the localization of plastic deformation in temperature sensitive visco-plastic materials, _J. Mech. Mat. Structures_, 11(2):113–136, doi:[10.2140/jomms.2016.11.113](http://doi.org/10.2140/jomms.2016.11.113)
