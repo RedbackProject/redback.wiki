@@ -3,6 +3,11 @@ In Redback, we are using some of these functions to [create meshes from CT scan 
 
 VTK will be linked to MOOSE when compiling Libmesh with the right options.
 
+## Installation
+Moose is installed automatically when running the MOOSE Environment package in the third step of [MOOSE compilation](http://mooseframework.org/getting-started/osx/).
+
+If you need to install it on a cluster, you should run the file that has been created following the instructions [here](http://mooseframework.org/wiki/buildingredistributable/deb_redist/deb_redist-install/vtk/).
+
 ## Compilation Commands
 The official way of installing VTK is as follow:
 
@@ -33,3 +38,6 @@ When you run the tests, you will be able to see that some tests have been skippe
 You will easily notice on some either `VTK!=false` or `VTK!=true`.
 
 The one that proves that VTK has been successfully installed is `VTK!=false`.
+
+## Known errors
+* For unknown reasons, VTK is not running with more than 21 processors on LEONARDI CLUSTER.
