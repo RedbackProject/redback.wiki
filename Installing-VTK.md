@@ -1,9 +1,9 @@
 VTK (Visualisation ToolKit) is a C++ class library that MOOSE needs to use modules of Image Processing.
 In Redback, we are using some of these functions to [create meshes from CT scan images](Creating meshes from CT-scan images).
 
-VTK will be installed when compiling Libmesh with the right options.
+VTK will be linked to MOOSE when compiling Libmesh with the right options.
 
-## Installation Commands
+## Compilation Commands
 The official way of installing VTK is as follow:
 
     cd ~/projects/moose/scripts
@@ -11,7 +11,7 @@ The official way of installing VTK is as follow:
 
 This is described in http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
 
-## Manual Installation
+## Manual Compilation
 Instead of using variables that are not always pointing to the right folders that we need, you need to find the absolute path of the include and the lib folder of VTK.
 The paths should look like this:
 
@@ -26,10 +26,10 @@ Then you run the same scripts with the absolute paths instead of the variables. 
     cd ~/projects/moose/scripts
     ./update_and_rebuild_libmesh.sh --with-vtk-include=/opt/moose/vtk-6.3/clang-opt/include/vtk-6.3 --with-vtk-lib=/opt/moose/vtk-6.3/clang-opt/lib
 
-## Verification of sucessful installation
+## Verification of successful compilation
 Pick up to the steps after Libmesh compilation in MOOSE [Getting Started](http://mooseframework.org/getting-started/).
 
 When you run the tests, you will be able to see that some tests have been skipped.
 You will easily notice on some either `VTK!=false` or `VTK!=true`.
 
-The one that proves that VTK has been sucessfully installed is `VTK!=false`.
+The one that proves that VTK has been successfully installed is `VTK!=false`.
