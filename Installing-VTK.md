@@ -7,6 +7,7 @@ VTK will be linked to MOOSE when compiling Libmesh with the right options.
 Moose is installed automatically when running the MOOSE Environment package in the third step of [MOOSE compilation](http://mooseframework.org/getting-started/osx/).
 
 If you need to install it on a cluster, you should run the file that has been created following the instructions [here](http://mooseframework.org/wiki/buildingredistributable/deb_redist/deb_redist-install/vtk/).
+You will need to edit the file to fit the cluster's and the user's specifications.
 
 ## Compilation Commands
 The official way of installing VTK is as follow:
