@@ -46,7 +46,7 @@ the second step, adaptivity only coarsens the mesh, so you should take the highe
 
 In the second file `mesh_generation_step2.i` the _image_func_ paragraph should be modified like explained above.
 
-In the third file `remove_duplicates.py` nb_qp should be equal to the number of nodes that your mesh elements have (8 for first order hexagons).
+In the third file `remove_duplicates.py` _nb_qp_ should be equal to the number of nodes that your mesh elements have (8 for first order hexagons).
 
 If you are taking the files from the folder `tests/image_subdomains` you will have to change the path of input files in all the files because they are all pointing to `gold/...`. Just remove `gold/` so that the files will be taken from your working directory.
 
