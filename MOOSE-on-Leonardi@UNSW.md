@@ -1,5 +1,5 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.
-This page documents the general commands and how to run REDBACK/MOOSE on it.
+This page documents the general commands on the cluster and how to run REDBACK/MOOSE on Leonardi.
 
 # Leonardi General Usage
 
@@ -63,7 +63,7 @@ You need to make sure that **all the tests of REDBACK are passing!**
 
 Note that you can’t use Leonardi during this installation and MUST not log out!
 
-# Running Moose or Redback
+# Running MOOSE or REDBACK
 
 A job file sample can be found in [REDBACK scripts](https://github.com/pou036/redback/tree/master/scripts).
 
@@ -71,17 +71,15 @@ We advise you to create directories
 * to store jobs output: `mkdir $HOME/logs`
 * to store input files, output files and meshes: `mkdir $HOME/run_files`
 
-In the run_job.sh file, edit
+In the `run_job.sh` file, edit
 * Partition, this is the name of the queue you will submit your job into. All available queues are documented in [Leonardi’s wiki](http://leonardi.unsw.wikispaces.net/Queues+and+Job+Sizes).
 * Job’s allocated resources: walltime, number of nodes, number of processors (`ntasks`). These attributes often depend on the partition chosen.
 * the executable
     * `$HOME/projects/redback/redback-opt` to use REDBACK
     * `/home/z5014651/opt/moose/moose/modules/combined/modules-opt` to use MOOSE modules
-
-*the executed command line
-mpirun -N 47 -n 47 $EXECUTABLE -i input_file.i
-N is the number of processors per node
-n is the total number of processors
+* the executed command line: `mpirun -N 47 -n 47 $EXECUTABLE -i input_file.i`
+    * N is the number of processors per node
+    * n is the total number of processors
 
 # Further documentation
 
