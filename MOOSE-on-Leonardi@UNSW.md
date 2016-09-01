@@ -1,114 +1,90 @@
-Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.  This page documents how to compile and run Moose on it. Here's a short table of contents:
+Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.
+This page documents the general commands and how to run REDBACK/MOOSE on it.
 
-* [How to use Leonardi](#user-content-how-to-use-leonardi)
-* [Compiling/Updating Moose](#user-content-compiling-moose)
-* [Running Moose/Redback](#user-content-running-moose-or-redback)
+# Leonardi General Usage
 
+### Connection to the cluster
+1. From your terminal, type `ssh z1234567@leonardi.eng.unsw.edu.au` (replace by your zID)
+2. You will be prompted to enter a password which is your zpass.
 
-# How to use Leonardi
-This will get you started: http://leonardi.unsw.wikispaces.net/Getting+Started
+For Windows machines, use [PUTTY](http://www.putty.org/).
 
-We also have a tutorial introducing you to Linux and HPC in general: http://cfdlab.unsw.wikispaces.net/file/detail/hpc-tutorial-gsoe9400.pptx
+### Modules
+* Access to available modules: `module avail`
+* Access to currently loaded modules: `module list`
+* Loading module X: `load module X`
+* Unloading module X: `unload module X`
+* Unloading all modules: `module purge`
 
-Connect to the cluster for example (using your proper zID) with
-    
-    ssh <username>; e.g. z1234567@leonardi.eng.unsw.edu.au
-    
-To run MOOSE/Redback jobs on Leonardi, more fancy scripting tips can be found:
-* [regarding PBS](https://wiki.hpcc.msu.edu/display/hpccdocs/Advanced+Scripting+Using+PBS+Environment+Variables) (external link)
-* [regarding mpirun](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php) (external link)
+### Submitting a job
 
-To submit a job:
-    
-    qsub <jobscript_filename>
+    sbatch run_job.sh
 
-Please note that you have to specify which queue your job belongs to in your jobscript or you'll get an error.
-    
-To track status of jobs:
-    
-    squeue -u <username; usually zID>
+### Tracking Jobs
+
+* Status of jobs: `squeue –u z1234567` (your zID)
 
 You will see lines like this:
-    
-    26062   short64  CASE1-7 z3268988  R    5:08:11      1 ec06b01
-    
-the first number is the job number.  'R' means it's running.  'C' would means it's cancelled (or finished).
 
-To see when your job will be started:
-    
-    squeue --start -j <jobnumber>
-    
-To delete a job:
-    
-    qdel <job id; get this from qsub/qstat>
+    JOBID  PARTITION  NAME   USER     ST    TIME       NODES NODELIST(REASON)
+    26062   short64   JOB   z1234567   R    5:08:11      1      ec06b01
 
-To watch a job's output in real-time:
-    
-    tail -f <filename of output; usually slurm-(jobnumber).out>
-    
-For job optimization, the following may be useful (to be expanded on):
-    
-    Slurm srun
-    Sacct
-    Scontrol show job
-    
+`R` means the job is running.
+
+* To watch a job's output in real-time: `tail -f logs/run-26062.log` (filename of output)
+* To see when your job will be started: `squeue --start -j 26062` (job ID)
+* To cancel a job: `scancel 26062` (job ID)
+* For job optimization, the following may be useful (to be expanded on): `Slurm srun` `Sacct` `Scontrol show job`
+
+
 # How to transfer files To/From Leonardi
-We use FileZilla (be careful of the bundled adware!  Don't use the Sourceforge installer).
+We use [FileZilla](https://filezilla-project.org/) (be careful of the bundled adware!  Don't use the Sourceforge installer).
 
 Do NOT use FireFTP.  It causes file corruption.
 
-# Compiling Moose
+# MOOSE Structure on Leonardi
 
-The following instructions allow you to install (download and compile) all required components to run redback on Leonardi:
-* copy the following files from [doc/installation/Leonardi](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi) to your home directory on Leonardi:
- *  `install.sh`
- *  `moose-dev-gcc`
- *  `test_redback.pbs`
-* Edit `install.sh`. Change the value (0 or 1) of the three following flags at the top of the file, depending on what you want to do. The defaults (all three values set to 1) installs everything.
- * `DO_INSTALL_PREREQUISITES=0` to (not) install petsc 
- * `DO_COMPILE_LIBMESH=0` to (not) install libmesh
- * `DO_INSTALL_OR_UPDATE_MOOSE_REDBACK=0` to (not) install/update Moose and Redback
-* `chmod u+x install.sh` to make that file executable.
-* `./install.sh` to run the script. This should take about 45min. Note that this script *is* meant to be executed on the head nodes as the blades don't have CMake installed.
-* Test your installation by running a short redback benchmark: `qsub test_redback.pbs`
-* Clean up. You can now delete the `tmp` directory, as well as the files `~/moose-dev-gcc`, `~/test_redback.pbs` and `install.sh`.
+For a more user-friendly use of Leonardi, we decided to install one common MOOSE version. Users will not have to install it on their account, they will only need to install their own REDBACK (that will be built on this MOOSE).
 
-## Known problems
-- You might experience a pause in the script with the following prompt:
-    
-    ATTENTION! pax archive volume change required.
-    Ready for archive volume: 1
-    Input archive name or "." to quit pax.
-    Archive name >
-    
-If this is the case, just type a dot (".") and press enter to continue. This problem arises from changes in libmesh and automake, which are independent projects from moose, so this prompt might or might (re-)appear in the future...
+This allows the user to have a functional MOOSE at all time and at the same time to have a personal REDBACK version where they can work on their own branch.
 
-- If you have a Redback or Moose directory that _doesn't_ contain the respective code, the script will fail.
+MOOSE and its prerequisites are installed in `/home/z5014651/opt/moose`.
+Martin Lesueur is the person in charge of this account. If you need any update on MOOSE, you need to contact him.
 
-## Producing a stable version for others to use
-The script `install.sh` can be touched (to your own risks!) to produce a "stable" version (for example in `/home/z3506778`) of Moose and Redback that will be used by other users. To do so:
-* edit `install.sh` to change the INSTALL_ROOT_DIR variable to `~/stable_MOOSE` for example.
-* run the script as described above to install everything needed
+# Installing REDBACK
+
+1. Transfer `leonardi_redback_build.sh` in your home directory on Leonardi.
+2. Edit this file, change `BRANCH_NAME` on line 13 to the name of your branch on REDBACK
+3. `chmod u+x leonardi_redback_build.sh` to make that file executable
+4. `dos2unix leonardi_redback_build.sh` to remove trailing white spaces
+5. `./ leonardi_redback_build.sh` to run the script. You will see the output of the commands being executed. 
+
+You need to make sure that **all the tests of REDBACK are passing!**
+
+Note that you can’t use Leonardi during this installation and MUST not log out!
 
 # Running Moose or Redback
 
-## Running the precompiled version
-There are recommended "stable" versions of Moose and Redback (in Thomas' directory) to use for anyone who doesn't need to compile their own. See an example job script [doc/installation/Leonardi/test-stable-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-stable-redback.pbs). Basically it boils down to 
-    
-    module load rocks-openmpi
-    module load opt-python
-    export STABLE_MOOSE_ROOT_DIR=/home/z3506778
-    cd <working_dir>
-    mpirun -n <nb_procs> $STABLE_MOOSE_ROOT_DIR/projects/redback/redback-opt -i <input_file.i>
-    
+A job file sample can be found in [REDBACK scripts](https://github.com/pou036/redback/tree/master/scripts).
 
-## Running your own compiled version
-Once you have a clean version installed in your own directory (instructions above), you can submit simulations as jobs to the queue by following the example described in the job file [doc/installation/Leonardi/test-own-redback.pbs](https://github.com/pou036/redback/blob/master/doc/installation/Leonardi/test-own-redback.pbs)
+We advise you to create directories
+* to store jobs output: `mkdir $HOME/logs`
+* to store input files, output files and meshes: `mkdir $HOME/run_files`
 
-Basically it boils down to 
-    
-    module load rocks-openmpi
-    module load opt-python
-    cd <working_dir>
-    mpirun -n <nb_procs> <path_to_redback-opt> -i <input_file.i>
-    
+In the run_job.sh file, edit
+* Partition, this is the name of the queue you will submit your job into. All available queues are documented in [Leonardi’s wiki](http://leonardi.unsw.wikispaces.net/Queues+and+Job+Sizes).
+* Job’s allocated resources: walltime, number of nodes, number of processors (`ntasks`). These attributes often depend on the partition chosen.
+* the executable
+    * `$HOME/projects/redback/redback-opt` to use REDBACK
+    * `/home/z5014651/opt/moose/moose/modules/combined/modules-opt` to use MOOSE modules
+
+*the executed command line
+mpirun -N 47 -n 47 $EXECUTABLE -i input_file.i
+N is the number of processors per node
+n is the total number of processors
+
+# Further documentation
+
+Leonardi website has a [tutorial](http://cfdlab.unsw.wikispaces.net/file/detail/hpc-tutorial-gsoe9400.pptx) introducing you to Linux and HPC in general.
+
+Refer to the [slurm documentation](http://slurm.schedmd.com/sbatch.html) for more sbatch commands to run the job.
