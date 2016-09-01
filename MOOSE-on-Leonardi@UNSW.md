@@ -1,6 +1,8 @@
 Leonardi is a HPC cluster from the Faculty of Engineering at UNSW.
 This page documents the general commands on the cluster and how to run REDBACK/MOOSE on Leonardi.
 
+All necessary files can be found in the folder [scripts/leonardi](https://github.com/pou036/redback/tree/master/scripts/leonardi).
+
 # Leonardi General Usage
 
 ### Connection to the cluster
@@ -51,9 +53,11 @@ This allows the user to have a functional MOOSE at all time and at the same time
 MOOSE and its prerequisites are installed in `/home/z5014651/opt/moose`.
 Martin Lesueur is the person in charge of this account. If you need any update on MOOSE, you need to contact him.
 
+For a personal installation of MOOSE, please refer to [leonardi_build.sh](https://github.com/pou036/redback/blob/master/scripts/leonardi/leonardi_build.sh).
+
 # Installing REDBACK
 
-1. Transfer `leonardi_redback_build.sh` in your home directory on Leonardi.
+1. Transfer [leonardi_redback_build.sh](https://github.com/pou036/redback/blob/master/scripts/leonardi/leonardi_redback_build.sh) in your home directory on Leonardi.
 2. Edit this file, change `BRANCH_NAME` on line 13 to the name of your branch on REDBACK
 3. `chmod u+x leonardi_redback_build.sh` to make that file executable
 4. `dos2unix leonardi_redback_build.sh` to remove trailing white spaces
@@ -65,13 +69,11 @@ Note that you can’t use Leonardi during this installation and MUST not log out
 
 # Running MOOSE or REDBACK
 
-A job file sample can be found in [REDBACK scripts](https://github.com/pou036/redback/tree/master/scripts).
-
 We advise you to create directories
 * to store jobs output: `mkdir $HOME/logs`
 * to store input files, output files and meshes: `mkdir $HOME/run_files`
 
-In the `run_job.sh` file, edit
+In [run_job.sh](https://github.com/pou036/redback/blob/master/scripts/leonardi/run_job.sh), edit
 * Partition, this is the name of the queue you will submit your job into. All available queues are documented in [Leonardi’s wiki](http://leonardi.unsw.wikispaces.net/Queues+and+Job+Sizes).
 * Job’s allocated resources: walltime, number of nodes, number of processors (`ntasks`). These attributes often depend on the partition chosen.
 * the executable
