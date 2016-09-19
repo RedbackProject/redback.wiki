@@ -83,6 +83,11 @@ In [run_job.sh](https://github.com/pou036/redback/blob/master/scripts/leonardi/r
     * N is the number of processors per node
     * n is the total number of processors
 
+You can add more options at the end of the command line that allows you to personalise the submitted input file like these two:
+* `Mesh/file={mesh_location}` to change the mesh you run the simulation on
+* `Outputs/file_base={output_filebase}` to change the output name and location of the simulatin
+
+
 # Further documentation
 
 Leonardi website has a [tutorial](http://cfdlab.unsw.wikispaces.net/file/detail/hpc-tutorial-gsoe9400.pptx) introducing you to Linux and HPC in general.
