@@ -10,7 +10,7 @@ If you need to install it on a cluster, you should run the file that has been cr
 You will need to edit the file to fit the cluster's and the user's specifications.
 
 ## Compilation Commands
-For the automatic official compilation of VTK, follow MOOSE page: http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
+For the automatic official compilation of VTK, follow the commands on this MOOSE page: http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
 
 ## Manual Compilation
 Instead of using variables that are not always pointing to the right folders that we need, you need to find the absolute path of the include and the lib folder of VTK.
