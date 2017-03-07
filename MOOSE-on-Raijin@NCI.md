@@ -26,7 +26,7 @@ Handy commands:
     lquota : see disk quotas
     nci_account : see group hours usage
     
-The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  There is also a massdata quota with 1TB, which is only to be used to archive large data files (not very useful).
+The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  There is also a 1TB massdata quota, which requires special commands and is only to be used to archive large data files (not very useful) https://opus.nci.org.au/display/Help/MASSDATA+User+Guide.
 
 ## Petsc
 
