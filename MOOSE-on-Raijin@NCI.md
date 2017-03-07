@@ -2,7 +2,7 @@
 
 ## Modules
 
-Raijin has most of the software we'd want already installed, as modules:
+Raijin has most of the software we need already installed as modules:
 
     module load intel-cc/17.0.1.132
     module load intel-mpi/2017.0.098
