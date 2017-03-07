@@ -10,7 +10,7 @@ Raijin has most of the software we'd want already installed, as modules:
     module load cmake/3.6.2
 
 ## Queues
-Each node is usually 16 threads.
+Each node is usually 32 threads.
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
     express: shorter wait time.  Processor-hours cost 3 credits each.
