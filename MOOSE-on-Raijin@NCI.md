@@ -36,7 +36,7 @@ Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't comp
 
 Add this to your .bashrc: 
     
-    export PATH="/home/561/jl1719/anaconda2/bin:$PATH"
+    export PATH="/short/ws55/jl1719/opt/anaconda2/bin:$PATH"
     
 remember to run 
     
