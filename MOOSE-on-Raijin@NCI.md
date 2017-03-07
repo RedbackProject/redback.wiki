@@ -34,9 +34,11 @@ Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't comp
 ## Anaconda
 
 Add this to your .bashrc: 
+    
     export PATH="/home/561/jl1719/anaconda2/bin:$PATH"
-
+    
 remember to run 
+    
     dos2unix .bashrc
-
+    
 Anaconda is ~2GB.  If this works as I expect, it would be better than having separate installs, since there's a tiny disk quota.
