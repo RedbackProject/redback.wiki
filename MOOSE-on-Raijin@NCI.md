@@ -10,7 +10,7 @@ Raijin has most of the software we'd want already installed, as modules:
     module load cmake/3.6.2
 
 ## Queues
-For each Sandy Bridge node, we have 2(cpu)*8(cores)*2(hyperthreading) = 32 threads.
+For each Sandy Bridge node, we have 2(cpu) x 8(cores) x 2(hyperthreading) = 32 threads.
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
     express: shorter wait time.  Processor-hours cost 3 credits each.
