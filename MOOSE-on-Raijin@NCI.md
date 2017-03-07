@@ -42,4 +42,4 @@ remember to run
     
     dos2unix .bashrc
     
-Anaconda is ~2GB.  If this works as I expect, it would be better than having separate installs, since there's a tiny disk quota.
+Anaconda is ~2GB.  If this works as I expect, it would be better than having separate installs.
