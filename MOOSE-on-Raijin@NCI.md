@@ -19,12 +19,13 @@ Each node is usually 16 threads.
 There are other specialized queues; see https://opus.nci.org.au/display/Help/Raijin+User+Guide
 
 Handy commands:
+    
     qsub <job_file> : submit job
     qstat -u <username> : show job stats.
     qdel <job_number> : delete job from queue
     lquota - see disk quotas
     nci_account - see group hours usage
-
+    
 The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  Apparently there is also a massdata quota with 1TB but I haven't found it yet (TODO).
 
 ## Petsc
