@@ -12,13 +12,19 @@ Raijin has most of the software we'd want already installed, as modules:
 Queues:
 Each node is usually 16 threads.
 
-normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
-express: shorter queue.  Processor-hours cost 3 credits each.
-copyq: the only queue that has internet access.  Restricted to 1 CPU and walltime <= 10 hours.  1 credit per processor-hour.
+    normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
+    express: shorter queue.  Processor-hours cost 3 credits each.
+    copyq: the only queue that has internet access.  1 CPU and walltime <= 10 hours.  1 credit/processor-hour.
 
 There are other specialized queues; see https://opus.nci.org.au/display/Help/Raijin+User+Guide
 
-The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  
+Handy commands:
+    qsub <job_file> : submit job
+    qstat -u <username> : show job stats.
+    qdel <job_number> : delete job from queue
+    lquota - see disk quotas
+    nci_account - see group hours usage
 
-The Petsc module lacks Hypre; Libmesh complains about this.  I'm currently trying to build a working installation.
-I'll see if I can make a shared installation of Petsc/Anaconda etc.  I'll use the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
+The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  Apparently there is also a massdata quota with 1TB but I haven't found it yet (TODO).
+
+The Petsc module lacks Hypre; Libmesh complains about this.  I'm currently trying to build a working install.  I'll see if I can make a shared installation.  I'm using the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
