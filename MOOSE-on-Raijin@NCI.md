@@ -1,6 +1,6 @@
 (This page is under construction).
 
-Installation:
+# Installation
 
 Raijin has most of the software we'd want already installed, as modules:
 
@@ -9,7 +9,7 @@ Raijin has most of the software we'd want already installed, as modules:
     module load vtk/6.3.0
     module load cmake/3.6.2
 
-Queues:
+# Queues
 Each node is usually 16 threads.
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
@@ -27,4 +27,16 @@ Handy commands:
 
 The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota.  Apparently there is also a massdata quota with 1TB but I haven't found it yet (TODO).
 
-The Petsc module lacks Hypre; Libmesh complains about this.  I'm currently trying to build a working install.  I'll see if I can make a shared installation.  I'm using the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
+#Petsc
+
+Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't compile.  I'm currently trying to build a working install.  I'll see if I can make a shared installation.  I'm using the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
+
+# Anaconda
+
+Add this to your .bashrc: 
+    export PATH="/home/561/jl1719/anaconda2/bin:$PATH"
+
+remember to run 
+    dos2unix .bashrc
+
+Anaconda is ~2GB.  If this works as I expect, it would be better than having separate installs, since there's a tiny disk quota.
