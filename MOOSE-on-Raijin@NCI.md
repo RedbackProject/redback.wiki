@@ -31,6 +31,42 @@ The home directory has a tiny 2GB quota.  However, there is a shared drive under
 ## Petsc
 
 Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't compile.  I'm currently trying to build a working install.  I'll see if I can make a shared installation.  I'm using the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
+    
+    module load intel-cc/17.0.1.132
+    module load intel-mpi/2017.0.098
+    module load vtk/6.3.0
+    module load cmake/3.6.2
+    export CC=mpicc 
+    export CXX=mpicxx
+    export FC=mpifc 
+    export F90=mpif90 
+    export MOOSE_JOBS=32
+    export STACK_SRC="/short/ws55/jl1719/tmp"
+    export PACKAGES_DIR="/short/ws55/jl1719/opt/moose"
+    cd $STACK_SRC/petsc-3.7.4
+    ./configure \
+    --prefix=$PACKAGES_DIR/petsc-3.7.4 \
+    --download-hypre=1 \
+    --with-ssl=0 \
+    --with-debugging=no \
+    --with-pic=1 \
+    --with-shared-libraries=1 \
+    --with-cc=mpiicc \
+    --with-cxx=mpiicpc \
+    --with-fc=mpif90 \
+    --download-fblaslapack=1 \
+    --download-metis=1 \
+    --download-parmetis=1 \
+    --download-superlu_dist=1 \
+    --download-mumps=1 \
+    --download-scalapack=1 \
+    --CC=mpicc --CXX=mpicxx --FC=mpifc --F77=mpif77 --F90=mpif90 \
+    --CFLAGS='-fPIC' \
+    --CXXFLAGS='-fPIC' \
+    --FFLAGS='-fPIC' \
+    --FCFLAGS='-fPIC' \
+    --F90FLAGS='-fPIC' \
+    --F77FLAGS='-fPIC'
 
 ## Anaconda
 
