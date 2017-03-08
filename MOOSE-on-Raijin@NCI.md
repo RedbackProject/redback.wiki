@@ -1,6 +1,6 @@
 Raijin is a very large Linux cluster owned by NCI.  It runs PBS.  Hardware is mostly Sandy Bridge, with some Broadwell-E.  It's much bigger and faster than Leonardi.  There are some specialized nodes with GPU acceleration or very large memory.
 
-## Queues
+## Queues, Commands, Quotas
 For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
