@@ -4,10 +4,11 @@
 
 Raijin has most of the software we need already installed as modules:
 
-    module load intel-cc/17.0.1.132
-    module load intel-mpi/2017.0.098
-    module load vtk/6.3.0
-    module load cmake/3.6.2
+	module load gcc/5.2.0
+	module load llvm/3.9.1
+	module load vtk/6.3.0
+	module load cmake/3.6.2
+	module load intel-mpi/2017.0.098
 
 ## Queues
 For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.
@@ -31,47 +32,50 @@ The home directory has a tiny 2GB quota.  However, there is a shared drive under
 
 ## Petsc
 
-Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't compile.  I'm currently trying to build a working install.  I'll see if I can make a shared installation.  I'm using the Intel compilers; They're probably a bit faster since the CPUs are Sandy Bridge/Broadwell-E.
+Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't compile.  I've built a working installation in /short/ws55/jl1719/opt/moose/petsc-3.7.4.  Note that the entire toolchain (Petsc -> Libmesh -> Moose -> Redback) needs to be built using the same compilers (i.e. with the same modules loaded) or you'll get many strange bugs.
+
+The modules are:
     
-    module load intel-cc/17.0.1.132
-    module load intel-mpi/2017.0.098
+    module load gcc/5.2.0
+    module load llvm/3.9.1
     module load vtk/6.3.0
     module load cmake/3.6.2
-    export CC=mpicc 
-    export CXX=mpicxx
-    export FC=mpifc 
-    export F90=mpif90 
-    export MOOSE_JOBS=32
-    export STACK_SRC="/short/ws55/jl1719/tmp"
+    module load intel-mpi/2017.0.098
+    
+petsc was configured using the following options:
+    
+	./configure \
+	--prefix=$PACKAGES_DIR/petsc-3.7.4 \
+	--download-hypre=1 \
+	--with-ssl=0 \
+	--with-debugging=no \
+	--with-pic=1 \
+	--with-shared-libraries=1 \
+	--with-cc=mpicc \
+	--with-cxx=mpicxx \
+	--with-fc=mpif90 \
+	--download-fblaslapack=1 \
+	--download-metis=1 \
+	--download-parmetis=1 \
+	--download-superlu_dist=1 \
+	--download-mumps=1 \
+	--download-scalapack=1 \
+	--CC=mpicc --CXX=mpicxx --FC=mpif90 --F77=mpif77 --F90=mpif90 \
+	--CFLAGS='-fPIC -fopenmp' \
+	--CXXFLAGS='-fPIC -fopenmp' \
+	--FFLAGS='-fPIC -fopenmp' \
+	--FCFLAGS='-fPIC -fopenmp' \
+	--F90FLAGS='-fPIC -fopenmp' \
+	--F77FLAGS='-fPIC -fopenmp' \
+	--LDFLAGS='-L/apps/gcc/5.2.0/lib64'
+
+Include this version of Petsc in your scripts with:
+    
     export PACKAGES_DIR="/short/ws55/jl1719/opt/moose"
-    cd $STACK_SRC/petsc-3.7.4
-    ./configure \
-    --prefix=$PACKAGES_DIR/petsc-3.7.4 \
-    --download-hypre=1 \
-    --with-ssl=0 \
-    --with-debugging=no \
-    --with-pic=1 \
-    --with-shared-libraries=1 \
-    --with-cc=mpiicc \
-    --with-cxx=mpiicpc \
-    --with-fc=mpif90 \
-    --download-fblaslapack=1 \
-    --download-metis=1 \
-    --download-parmetis=1 \
-    --download-superlu_dist=1 \
-    --download-mumps=1 \
-    --download-scalapack=1 \
-    --CC=mpicc --CXX=mpicxx --FC=mpifc --F77=mpif77 --F90=mpif90 \
-    --CFLAGS='-fPIC' \
-    --CXXFLAGS='-fPIC' \
-    --FFLAGS='-fPIC' \
-    --FCFLAGS='-fPIC' \
-    --F90FLAGS='-fPIC' \
-    --F77FLAGS='-fPIC'
-
+    export PETSC_DIR="$PACKAGES_DIR/petsc-3.7.4"
+    
 ## Anaconda
-
-Add this to your .profile (not .bashrc): 
+I've also built a shared Anaconda 2.7 installation.  Add this to your .profile (not .bashrc): 
     
     export PATH="/short/ws55/jl1719/opt/anaconda2/bin:$PATH"
     
@@ -79,4 +83,4 @@ remember to run
     
     dos2unix .profile
     
-Anaconda is ~2GB.  If this works as I expect, it would be better than having separate installs.
+Anaconda is ~2GB.  Considering our limited space, it's better than having separate installs.
