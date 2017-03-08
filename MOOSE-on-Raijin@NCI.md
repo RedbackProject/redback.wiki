@@ -1,14 +1,4 @@
-(This page is under construction; the Petsc stuff is not necessarily correct!).
-
-## Modules
-
-Raijin has most of the software we need already installed as modules:
-
-	module load gcc/5.2.0
-	module load llvm/3.9.1
-	module load vtk/6.3.0
-	module load cmake/3.6.2
-	module load intel-mpi/2017.0.098
+Raijin is a very large Linux cluster owned by NCI.  It runs PBS.  Hardware is mostly Sandy Bridge, with some Broadwell-E.  It's much bigger and faster than Leonardi.  There are some specialized nodes with GPU acceleration or very large memory.
 
 ## Queues
 For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.
