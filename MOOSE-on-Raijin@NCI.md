@@ -14,7 +14,8 @@ For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
     express: shorter wait time.  Processor-hours cost 3 credits each.
-    copyq: the only queue that has internet access.  1 CPU and walltime <= 10 hours.  1 credit/processor-hour.
+    copyq: the only queue that has internet access.  1 CPU only and walltime <= 10 hours.  
+           1 credit/processor-hour.  Probably easier to just use the interactive session.
 
 There are other specialized queues; see https://opus.nci.org.au/display/Help/Raijin+User+Guide
 
