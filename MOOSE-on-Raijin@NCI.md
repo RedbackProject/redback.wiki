@@ -20,7 +20,7 @@ Under /short/ws55/ you will find a folder with each username, including yours.  
 There is also a 1TB massdata quota, which requires special commands and is only to be used to archive large data files (not very useful) https://opus.nci.org.au/display/Help/MASSDATA+User+Guide.
 
 ## Queues, Commands
-For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.  The following are the most common queues:
+For each Sandy Bridge node, we have 2(cpus) x 8(cores) = 16 threads (hyperthreading is disabled by default).  The following are the most common queues:
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
     express: shorter wait time.  Processor-hours cost 3 credits each.
@@ -28,6 +28,9 @@ For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 
            1 credit/processor-hour.  Probably easier to just use the interactive session.
 
 There are other specialized queues; see https://opus.nci.org.au/display/Help/Raijin+User+Guide
+
+Use "nf_limits -P ws55 -n <number_of_cpus> -q <queue>" to determine how much memory you can request.
+
 
 Handy commands:
     
