@@ -29,7 +29,7 @@ For each Sandy Bridge node, we have 2(cpus) x 8(cores) = 16 threads (hyperthread
 
 There are other specialized queues; see https://opus.nci.org.au/display/Help/Raijin+User+Guide
 
-Use "nf_limits -P ws55 -n <number_of_cpus> -q <queue>" to determine how much memory you can request.
+Use "nf_limits -P ws55 -n (number_of_cpus) -q (queue)" to determine how much memory you can request.
 
 
 Handy commands:
