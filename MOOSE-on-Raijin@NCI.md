@@ -3,7 +3,23 @@ Raijin is a very large Linux cluster owned by NCI.  It runs PBS.  Hardware is mo
 ## Getting started
 If you just want a working Moose installation (rather than compile your own), simply copy /short/ws55/.profile into your home folder.  You can do this using Filezilla or console commands.  Also there is a job template /short/ws55/template.pbs
 
-## Queues, Commands, Quotas
+## Folders and Permissions
+
+###Home directory
+You can find your home directory with 
+    
+    cd ~
+    pwd
+    
+###Shared folder
+
+The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota, shared amongst everyone in our project.  
+
+Under /short/ws55/ you will find a folder with each username, including yours.  You can read and write to your folder, and to the base /short/ws55 folder.  You have read (but not write) access to the folders of other users.
+
+There is also a 1TB massdata quota, which requires special commands and is only to be used to archive large data files (not very useful) https://opus.nci.org.au/display/Help/MASSDATA+User+Guide.
+
+## Queues, Commands
 For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.  The following are the most common queues:
 
     normal: largest number of requestable CPUs.  Processor-hours cost 1 credit each.
@@ -21,8 +37,6 @@ Handy commands:
     lquota : see disk quotas
     nci_account : see group hours usage
     
-The home directory has a tiny 2GB quota.  However, there is a shared drive under /short/ws55 with 72GB quota, shared amongst everyone in our project.  There is also a 1TB massdata quota, which requires special commands and is only to be used to archive large data files (not very useful) https://opus.nci.org.au/display/Help/MASSDATA+User+Guide.
-
 ## Petsc
 
 Raijin's Petsc module lacks Hypre; Libmesh complains about this and doesn't compile.  I've built a working installation in /short/ws55/jl1719/opt/moose/petsc-3.7.4.  Note that the entire toolchain (Petsc -> Libmesh -> Moose -> Redback) needs to be built using the same compilers (i.e. with the same modules loaded) or you'll get many strange bugs.
