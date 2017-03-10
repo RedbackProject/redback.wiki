@@ -36,6 +36,7 @@ Handy commands:
     qdel <job_number> : delete job from queue
     lquota : see disk quotas
     nci_account : see group hours usage
+    nf_limits : see memory and walltime limits for a given number of CPUs on a given queue.  e.g. nf_limits -P ws55 -n 512 -q normal
     
 ## Petsc
 
