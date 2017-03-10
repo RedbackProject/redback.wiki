@@ -1,7 +1,7 @@
 Raijin is a very large Linux cluster owned by NCI.  It runs PBS.  Hardware is mostly Sandy Bridge, with some Broadwell-E.  It's much bigger and faster than Leonardi.  There are some specialized nodes with GPU acceleration or very large memory.
 
 ## Getting started
-If you just want a working Moose installation (rather than compile your own), simply copy /short/ws55/.profile into your home folder.  You can do this using Filezilla or console commands.
+If you just want a working Moose installation (rather than compile your own), simply copy /short/ws55/.profile into your home folder.  You can do this using Filezilla or console commands.  Also there is a job template /short/ws55/template.pbs
 
 ## Queues, Commands, Quotas
 For each Sandy Bridge node, we have 2(cpus) x 8(cores) x 2(hyperthreading) = 32 threads.  The following are the most common queues:
