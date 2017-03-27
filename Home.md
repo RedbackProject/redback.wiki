@@ -8,13 +8,13 @@ Dissipative feedBACKs in a tightly coupled manner.
 The purpose of this wiki is to show some user-friendly documentation eventually... :-)  
 Currently we have 
 * the ongoing draft of Redback  [[LaTeX documentation|https://github.com/pou036/redback/blob/master/doc/theory/theory.pdf]] in the source code.
-* the [RedbackDoxygen](automatic Doxygen-generated files)
+* the [[automatic Doxygen-generated files|RedbackDoxygen]]
 
 Here are some other useful pages
-* [GettingStarted](Getting started)
-* [Using Leonardi](MOOSE on Leonardi@UNSW)
-* [Using Raijin](MOOSE on Raijin@NCI)
-* [TimeStepper](TimeSteppers)
+* [[Getting started|GettingStarted]]
+* [[MOOSE on Leonardi@UNSW|Using Leonardi]]
+* [[MOOSE on Raijin@NCI|Using Raijin]]
+* [[TimeSteppers |TimeStepper]]
 * How to deal with [Porosity](Porosity)
 * New [Gmsh reader](Gmsh reader) : reading lower-dimensional elements
 * (Partial) [RedbackBranches](List of Redback branches) to keep track of current developments
