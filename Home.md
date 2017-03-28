@@ -12,8 +12,8 @@ Currently we have
 
 Here are some other useful pages
 * [Getting started](https://github.com/pou036/redback/wiki/GettingStarted)
-* [MOOSE on Leonardi@UNSW](Using Leonardi)
-* [MOOSE on Raijin@NCI](Using Raijin)
+* [Using Leonardi@UNSW](https://github.com/pou036/redback/wiki/MOOSE-on-Leonardi@UNSW)
+* [Using Raijin](https://github.com/pou036/redback/wiki/MOOSE-on-Raijin@NCI)
 * [TimeSteppers](https://github.com/pou036/redback/wiki/TimeStepper)
 * How to deal with [Porosity](https://github.com/pou036/redback/wiki/Porosity)
 * New [Gmsh reader](Gmsh reader) : reading lower-dimensional elements
