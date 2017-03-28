@@ -18,16 +18,16 @@ Here are some other useful pages
 * How to deal with [Porosity](https://github.com/pou036/redback/wiki/Porosity)
 * New [Gmsh reader](https://github.com/pou036/redback/wiki/Gmsh-reader) : reading lower-dimensional elements
 * (Partial) [RedbackBranches](https://github.com/pou036/redback/wiki/List-of-Redback-branches) to keep track of current developments
-* A [list of things that need to be done](list of things that need to be done).
-* [Setting up Atom](Setting up Atom)
-* [Working with the Moose VM](Working with the Moose VM)
+* A [list of things that need to be done](https://github.com/pou036/redback/wiki/list-of-things-that-need-to-be-done).
+* [Setting up Atom](https://github.com/pou036/redback/wiki/Setting-up-Atom)
+* [Working with the Moose VM](https://github.com/pou036/redback/wiki/Working-with-the-Moose-VM)
 * [Known issues and fixes](Known issues and fixes)
 * [Redback users group](https://groups.google.com/forum/#!forum/redback-users)
-* [Creating meshes from CT scan images](Creating meshes from CT scan images)
+* [Creating meshes from CT scan images](https://github.com/pou036/redback/wiki/Creating-meshes-from-CT-scan-images)
 
 We are working towards merging our code upstream:
-* Passing [the preliminary tests](Passing moose_tests)
+* Passing [the preliminary tests](https://github.com/pou036/redback/wiki/Passing-moose_tests)
 
 **Publications** 
 
-See the list of [Publications](Redback Publications) that are using Redback.
+See the list of [Publications](https://github.com/pou036/redback/wiki/Redback-Publications) that are using Redback.
