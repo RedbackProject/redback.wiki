@@ -1,12 +1,12 @@
 VTK (Visualisation ToolKit) is a C++ class library that MOOSE needs to use modules of Image Processing.
-In Redback, we are using some of these functions to [create meshes from CT scan images](Creating meshes from CT-scan images).
+In Redback, we are using some of these functions to  [create meshes from CT scan images](https://github.com/pou036/redback/wiki/Creating-meshes-from-CT-scan-images).
 
-VTK will be linked to MOOSE when compiling Libmesh with the right options.
+VTK is installed automatically when running the MOOSE Environment package in [MOOSE getting started](http://mooseframework.org/getting-started).
+VTK is then linked to MOOSE when compiling Libmesh with the right options.
 
 ## Installation
-VTK is installed automatically when running the MOOSE Environment package in the third step of [MOOSE compilation](http://mooseframework.org/getting-started/osx/).
 
-If you need to install it on a cluster, you should run the file that has been created following the instructions [here](http://mooseframework.org/wiki/buildingredistributable/deb_redist/deb_redist-install/vtk/).
+If you need to install it manually (on a cluster for example), you should run the file that has been created following the instructions [here](http://mooseframework.org/wiki/buildingredistributable/deb_redist/deb_redist-install/vtk/).
 You will need to edit the file to fit the cluster's and the user's specifications.
 
 ## Compilation Commands
