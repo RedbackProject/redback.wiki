@@ -16,8 +16,8 @@ Here are some other useful pages
 * [Using Raijin](https://github.com/pou036/redback/wiki/MOOSE-on-Raijin@NCI)
 * [TimeSteppers](https://github.com/pou036/redback/wiki/TimeStepper)
 * How to deal with [Porosity](https://github.com/pou036/redback/wiki/Porosity)
-* New [Gmsh reader](Gmsh reader) : reading lower-dimensional elements
-* (Partial) [RedbackBranches](List of Redback branches) to keep track of current developments
+* New [Gmsh reader](https://github.com/pou036/redback/wiki/Gmsh-reader) : reading lower-dimensional elements
+* (Partial) [RedbackBranches](https://github.com/pou036/redback/wiki/List-of-Redback-branches) to keep track of current developments
 * A [list of things that need to be done](list of things that need to be done).
 * [Setting up Atom](Setting up Atom)
 * [Working with the Moose VM](Working with the Moose VM)
