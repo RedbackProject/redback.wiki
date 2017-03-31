@@ -95,3 +95,20 @@ remember to run
     dos2unix .profile
     
 Anaconda is ~2GB.  Considering our limited space, it's better than having separate installs.
+
+## Python, MPI and multi-node jobs
+If you use Python to run multiple MPI tasks inside a PBS job that requests multiple nodes, by default all the tasks end up in one node while the rest sit idle.
+
+According to NCI tech support: The easiest way to make it spread out evenly is to specify the host to launch on to mpirun. You can get the list of hosts for your job by looking at the file specified in the PBS_NODEFILE environment variable, and then pass each in turn via mpirun --hosts <hostname>.
+
+Something like this:
+
+    #PBS_NODEFILE contains one line per core, not per node, so dedupe using a set instead of list
+    hosts = set()
+    with open(os.getenv("PBS_NODEFILE"), "r") as f:
+      for line in f:
+        hostname = line.strip()
+        hosts.add(hostname)
+    for host in hosts:
+      command_string = "mpirun --hosts " + host + " --np 16 redback_opt -i "+ jobfilenames.pop()
+      os.system(command_string)
