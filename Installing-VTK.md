@@ -9,6 +9,33 @@ VTK is then linked to MOOSE when compiling Libmesh with the right options.
 If you need to install it manually (on a cluster for example), you should run the file that has been created following the instructions [here](http://mooseframework.org/wiki/buildingredistributable/deb_redist/deb_redist-install/vtk/).
 You will need to edit the file to fit the cluster's and the user's specifications.
 
+## Installation Example: Raijin
+Make sure to have -DVTK_Group_MPI:BOOL=ON, or else it won't work with Libmesh.
+
+    <first, copy VTK-8.0.0.tar.gz to $STACK_SRC>
+    cd $STACK_SRC
+    tar zxvf VTK-8.0.0.tar.gz
+    export CC=gcc
+    export CXX=g++	  
+    mkdir -p $STACK_SRC/VTK8-Builds
+    cd $STACK_SRC/VTK8-Builds
+    cmake ../VTK-8.0.0 \
+        -DCMAKE_INSTALL_PREFIX=$PACKAGES_DIR/vtk-8.0/gcc-opt \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DVTK_Group_Rendering=OFF \
+        -DVTK_WRAP_PYTHON=ON \
+        -DVTK_Group_MPI:BOOL=ON \
+        -Wno-dev	  
+    make -j $MOOSE_JOBS
+    make -j16
+    make install
+
+    <assuming Moose is downloaded and up-to-date>
+    cd /short/ws55/jl1719/projects/moose/scripts
+    ./update_and_rebuild_libmesh.sh --with-vtk-include=/short/ws55/jl1719/opt/moose/vtk-8.0/gcc-opt/include/vtk-8.0
+    --with-vtk-lib=/short/ws55/jl1719/opt/moose/vtk-8.0/gcc-opt/lib
+
+
 ## Compilation Commands
 For the automatic official compilation of VTK, follow the commands on this MOOSE page: http://mooseframework.org/wiki/PhysicsModules/PhaseField/ImageReader/
 
