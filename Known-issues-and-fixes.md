@@ -68,4 +68,4 @@ In short, here are some of the main commands you might need:
    * type `bt` to see a backtrace
 * to find the line number from `RedbackMaterial::computeRedbackTerms() + 9435` for instance, see [this webpage](https://stackoverflow.com/questions/18112842/how-can-i-find-the-address-of-a-stack-trace-in-lldb-for-ios). Basically, type the following 2 commands:
    * `image lookup -v -F "RedbackMaterial::computeRedbackTerms"` to find `range = [0x0000000100186370-0x00000001001891d9)`
-   * source list -a `0x0000000100186370 + 9435`
+   * ```source list -a `0x0000000100186370 + 9435` ```
