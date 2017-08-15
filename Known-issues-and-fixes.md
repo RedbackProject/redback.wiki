@@ -1,4 +1,4 @@
-###The postprocessor in Peacock doesn't work
+## The postprocessor in Peacock doesn't work
 
 See this thread: https://groups.google.com/forum/#!topic/moose-users/VzU3yapallM
 
@@ -13,7 +13,7 @@ Linux/VM:
     cd ~/../../opt/moose/miniconda
     sudo ./conda uninstall pyqt
 
-###MPI error
+## MPI error
 
 If you see an MPI error like this one (obtained on a Mac) when running a moose or redback simulation:
 
@@ -45,7 +45,7 @@ A working solution (even though not the best or cleanest, so please help improve
 (...)
 ```
 
-###Use_displaced_mesh
+## Use_displaced_mesh
 
 This bool can be true or false. It is used in materials, kernels, boundary conditions, postprocessors.
 It has to be turned on for running NS simulations on a displaced mesh. It has to be turned off to run simulations of mechanics (using displacement as main variables).
