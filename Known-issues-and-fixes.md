@@ -51,3 +51,8 @@ This bool can be true or false. It is used in materials, kernels, boundary condi
 It has to be turned on for running NS simulations on a displaced mesh. It has to be turned off to run simulations of mechanics (using displacement as main variables).
 
 WHY ?
+
+## Running Redback in debug mode
+Running Redback in debug mode is useful to debug some issues. 
+* The starting page to learn about running Moose in debug mode is http://mooseframework.org/wiki/MooseExamples/Example_21/
+* You might want to go through a LLDB tutorial (e.g. https://lldb.llvm.org/tutorial.html)
