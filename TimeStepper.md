@@ -24,7 +24,7 @@ num_nli: number of non-linear iterations
 max_returnmap_iter: number of return map iterations (this is zero in elasticity and >0 in plasticity)
 dt: last timestep size
 
->value = "if(m<1, 0.01,if(((m<4.5)+(n<4))>1,if(((m<4)+(n<3))>1, dt*1.05,dt),dt*0.9))"
+>    value = "if(m<1, 0.01,if(((m<4.5)+(n<4))>1,if(((m<4)+(n<3))>1, dt*1.05,dt),dt*0.9))"
 
 This is the equation that controls timestep size.  Syntax is horrible because it all has to fit on one line.  With proper formatting it's not so bad:
 
@@ -44,16 +44,16 @@ This is the equation that controls timestep size.  Syntax is horrible because it
 
 Explanation:
 
->if(x,y,z)
+>    if(x,y,z)
 
 If condition-x, set timestep to y, otherwise set timestep to z.
 (m<4.5)+(n<4))>1: (condition_x+condition_y)>1 is logical AND.  Similarly, (condition_x+condition_y)>0 is logical OR. I can't find the proper syntax for logical AND anywhere so this will do.
 
->if(m<1,0.01, ...)
+>    if(m<1,0.01, ...)
 
 If m<1 (i.e. we're in elastic regime), set timestep-size to 0.01, otherwise {do stuff}.
 
->if(((m<4)+(n<3))>1, dt*1.05,dt)
+>    if(((m<4)+(n<3))>1, dt*1.05,dt)
 
 If m<4.5 AND n<4, set next timestep size to 1.05 times current timestep size; otherwise no change.
 
