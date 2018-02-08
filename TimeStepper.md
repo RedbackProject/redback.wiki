@@ -26,7 +26,7 @@ dt: last timestep size
 
 >value = "if(m<1, 0.01,if(((m<4.5)+(n<4))>1,if(((m<4)+(n<3))>1, dt*1.05,dt),dt*0.9))"
 
-Syntax is horrible because it all has to fit on one line.  With proper formatting:
+This is the equation that controls timestep size.  Syntax is horrible because it all has to fit on one line.  With proper formatting it's not so bad:
 
     if(
       m<1, 
