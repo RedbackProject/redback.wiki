@@ -50,7 +50,7 @@ If condition-x, set timestep to y, otherwise set timestep to z.
 
     (m<4.5)+(n<4))>1
 
-(condition_x+condition_y)>1 is logical AND.  Similarly, (condition_x+condition_y)>0 is logical OR. I can't find the proper syntax for logical operators anywhere so this will do.
+(boolean_x+boolean_y)>1 is logical AND.  Similarly, (boolean_x+boolean_y)>0 is logical OR. I can't find the proper syntax for logical operators anywhere so this will do.
 
     if(m<1,0.01, ...)
 
