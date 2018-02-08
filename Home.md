@@ -12,7 +12,6 @@ Currently we have
 
 Here are some other useful pages
 * [Getting started](https://github.com/pou036/redback/wiki/Getting-Started)
-* [Using Leonardi@UNSW](https://github.com/pou036/redback/wiki/MOOSE-on-Leonardi@UNSW)
 * [Using Raijin](https://github.com/pou036/redback/wiki/MOOSE-on-Raijin@NCI)
 * [TimeSteppers](https://github.com/pou036/redback/wiki/TimeSteppers)
 * How to deal with [Porosity](https://github.com/pou036/redback/wiki/Porosity)
