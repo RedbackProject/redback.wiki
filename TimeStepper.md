@@ -20,8 +20,10 @@ This tells Redback that you will use a user-supplied function.
 
 assign the num_nli, dt, max_returnmap_iter postprocessors to variables n, dt, m respectively.  These values should be visible in the csv file.  Values are updated at each timestep.
 
-num_nli: number of non-linear iterations
+num_nli: number of non-linear iterations 
+
 max_returnmap_iter: number of return map iterations (this is zero in elasticity and >0 in plasticity)
+
 dt: last timestep size
 
 >    value = "if(m<1, 0.01,if(((m<4.5)+(n<4))>1,if(((m<4)+(n<3))>1, dt*1.05,dt),dt*0.9))"
