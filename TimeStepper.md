@@ -12,10 +12,12 @@ The input file part looks something like this (from my sandstone sims):
     [../]
 
 >      type = ParsedFunction
+
 This tells Redback that you will use a user-supplied function.
 
 >      vals = 'num_nli dt max_returnmap_iter'
 >      vars = 'n dt m'
+
 assign the num_nli, dt, max_returnmap_iter postprocessors to variables n, dt, m respectively.  These values should be visible in the csv file.  Values are updated at each timestep.
 
 num_nli: number of non-linear iterations
@@ -43,13 +45,16 @@ Syntax is horrible because it all has to fit on one line.  With proper formattin
 Explanation:
 
 >if(x,y,z)
+
 If condition-x, set timestep to y, otherwise set timestep to z.
 (m<4.5)+(n<4))>1: (condition_x+condition_y)>1 is logical AND.  Similarly, (condition_x+condition_y)>0 is logical OR. I can't find the proper syntax for logical AND anywhere so this will do.
 
 >if(m<1,0.01, ...)
+
 If m<1 (i.e. we're in elastic regime), set timestep-size to 0.01, otherwise {do stuff}.
 
 >if(((m<4)+(n<3))>1, dt*1.05,dt)
+
 If m<4.5 AND n<4, set next timestep size to 1.05 times current timestep size; otherwise no change.
 
 The numbers in the above equation - 0.01, 4.5, 1.05, etc -- are obtained from trial and error.  Most likely they will be different for a different problem.  
