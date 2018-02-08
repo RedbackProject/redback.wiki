@@ -1,6 +1,6 @@
 Redback has an adaptive timestepper.  This means it can dynamically vary timestep size depending on how difficult the solve is.  Also, in the case where the sim crashes due to timestep being too large - "constitutive error" in the logs, it will automatically start back up with half the timestep size.
 
-Even when a simulation doesn't crash, having too large/too small timestep impacts performance.  You can wring a lot of speed out of large sims by tweaking the timestepper.  This may be worth it if you have to run an exceptionally large problem, or run the same sim many hundreds of times.
+Even when a simulation doesn't crash, having too large/too small timestep impacts performance.  You can wring a lot of speed out of large sims by tweaking the timestepper.  This may be worth it if you have to run an exceptionally large problem, or run the same sim many hundreds of times.  Alternatively, you can selectively lower the timestep size at critical points in the sim to prevent crashes.
 
 The input file part looks something like this (from my sandstone sims):
 
