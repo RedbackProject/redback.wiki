@@ -61,7 +61,7 @@ In short, here are some of the main commands you might need:
 * to compile Redback in debug mode: `METHOD=dbg make -j8`
 * to run all tests from the Redback directory: `./run_tests --dbg -j8`
 * to run specific tests only: `./run_tests --dbg --re 3_M`
-* to run a given test in debug mode, from that test input file directory: `lldb -- ../../redback-dbg -i bench_THM_DP.i`
+* to run a given test in debug mode, from that test input file directory: `lldb -- ../../redback-dbg -i bench_THM_DP.i` (note that you might need to use `sudo` if you get an "unable to attach" error)
    * you can then set a breakpoint with: `breakpoint set -n libmesh_handleFPE`
    * type `r` to run
    * type `frame variable` to see all variables and their values at that point
