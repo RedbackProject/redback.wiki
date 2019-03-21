@@ -21,6 +21,8 @@ This generates a .clang_complete file in the Redback directory, that has referen
 ### Autocomplete-moose:  
 Similar, but for *.i moose input files.  Install from atom; no extra configuration needed.
 
+### language-moose:  
+
 ### Switch-header-source:  
 
 This lets you switch between .h and .C files within a project quickly.
