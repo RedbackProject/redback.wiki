@@ -5,7 +5,7 @@
 ### Clone the project from GitHub
 
     cd ~/projects
-    git clone https://github.com/pou036/redback.git
+    git clone https://github.com/RedbackProject/redback.git
     cd ~/projects/redback
     git checkout master
     git pull
